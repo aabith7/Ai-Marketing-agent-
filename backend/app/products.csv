@@ -1,0 +1,801 @@
+name,category,sub_category,color,size,style,fit,fabric,gender,season,price,cost_price,stock_quantity,is_new_product
+Navy Oversized Jeans,Clothing,Jeans,Navy,L,Streetwear,Oversized,Fleece,Unisex,Festive,1699,767.64,22,False
+Red Regular Jacket,Clothing,Jacket,Red,XXL,Streetwear,Regular,Linen,Unisex,All Season,3449,2128.08,103,False
+Grey Slim Shorts,Clothing,Shorts,Grey,36,Streetwear,Slim,Linen,Women,All Season,549,247.1,73,False
+Brown Relaxed Hoodie,Clothing,Hoodie,Brown,XXL,Formal,Relaxed,Fleece,Unisex,All Season,1449,762.48,16,True
+White Straight Shorts,Clothing,Shorts,White,32,Streetwear,Straight,Polyester,Unisex,All Season,849,545.28,69,False
+Green Regular T-Shirt,Clothing,T-Shirt,Green,XS,Sporty,Regular,Cotton,Women,Winter,699,400.28,80,False
+Navy Slim T-Shirt,Clothing,T-Shirt,Navy,34,Casual,Slim,Rayon,Unisex,All Season,649,398.42,52,False
+Brown Relaxed Hoodie,Clothing,Hoodie,Brown,XL,Minimal,Relaxed,Fleece,Women,All Season,1999,1183.52,44,False
+Red Regular Shorts,Clothing,Shorts,Red,32,Formal,Regular,Linen,Unisex,Winter,749,347.34,124,False
+Blue Oversized Jacket,Clothing,Jacket,Blue,30,Streetwear,Oversized,Denim,Unisex,Festive,3849,1834.35,9,False
+Green Straight Hoodie,Clothing,Hoodie,Green,36,Sporty,Straight,Rayon,Unisex,Festive,2149,1158.66,2,True
+Green Regular Shirt,Clothing,Shirt,Green,XS,Ethnic,Regular,Polyester,Unisex,Festive,1699,1017.23,28,True
+Red Relaxed Jacket,Clothing,Jacket,Red,XS,Sporty,Relaxed,Denim,Unisex,Festive,3749,1955.22,123,False
+Grey Regular Suit,Clothing,Suit,Grey,36,Streetwear,Regular,Cotton,Men,Summer,5149,2493.44,40,True
+Beige Regular Suit,Clothing,Suit,Beige,L,Casual,Regular,Polyester,Unisex,All Season,7699,4753.96,118,False
+Green Oversized Suit,Clothing,Suit,Green,30,Sporty,Oversized,Fleece,Women,Festive,6049,3569.74,89,False
+Brown Oversized T-Shirt,Clothing,T-Shirt,Brown,36,Sporty,Oversized,Linen,Men,All Season,499,279.93,26,True
+Black Regular Suit,Clothing,Suit,Black,S,Streetwear,Regular,Fleece,Men,Festive,8299,5202.95,29,False
+Navy Straight Suit,Clothing,Suit,Navy,S,Casual,Straight,Cotton,Men,All Season,5799,2661.33,57,False
+Red Relaxed Suit,Clothing,Suit,Red,XS,Ethnic,Relaxed,Rayon,Men,All Season,5849,3715.29,136,False
+Black Regular Shorts,Clothing,Shorts,Black,XXL,Sporty,Regular,Linen,Men,Winter,549,297.46,54,True
+Black Regular Hoodie,Clothing,Hoodie,Black,34,Streetwear,Regular,Denim,Men,Summer,1549,812.4,96,False
+Grey Oversized Jeans,Clothing,Jeans,Grey,L,Ethnic,Oversized,Denim,Men,Winter,1899,1033.1,118,False
+Green Regular Jeans,Clothing,Jeans,Green,XXL,Casual,Regular,Fleece,Women,Winter,2249,1110.94,33,False
+Blue Relaxed Shorts,Clothing,Shorts,Blue,32,Minimal,Relaxed,Fleece,Women,Festive,549,266.22,52,False
+Green Straight Suit,Clothing,Suit,Green,XL,Casual,Straight,Denim,Women,All Season,4249,2401.02,106,False
+Green Slim Suit,Clothing,Suit,Green,30,Casual,Slim,Cotton,Men,Festive,5049,2285.89,39,True
+Green Slim Jeans,Clothing,Jeans,Green,XL,Minimal,Slim,Rayon,Unisex,All Season,2299,1205.34,122,False
+Red Slim Suit,Clothing,Suit,Red,XL,Ethnic,Slim,Denim,Women,Winter,8749,4494.05,122,False
+Brown Regular Suit,Clothing,Suit,Brown,XXL,Ethnic,Regular,Fleece,Unisex,Summer,6449,4123.03,98,True
+Grey Regular Shirt,Clothing,Shirt,Grey,34,Minimal,Regular,Polyester,Women,Festive,1149,784.53,136,False
+Beige Slim Jeans,Clothing,Jeans,Beige,XL,Minimal,Slim,Linen,Unisex,Summer,1599,915.24,23,False
+Beige Slim Shorts,Clothing,Shorts,Beige,XXL,Ethnic,Slim,Polyester,Unisex,Festive,449,207.94,34,False
+White Relaxed Jeans,Clothing,Jeans,White,M,Formal,Relaxed,Linen,Women,All Season,1999,1028.91,33,False
+Blue Oversized Jacket,Clothing,Jacket,Blue,M,Streetwear,Oversized,Cotton,Unisex,Winter,2149,1272.15,34,False
+Maroon Relaxed Jacket,Clothing,Jacket,Maroon,S,Formal,Relaxed,Linen,Women,Summer,1549,957.84,143,False
+Grey Straight T-Shirt,Clothing,T-Shirt,Grey,L,Ethnic,Straight,Cotton,Unisex,Festive,499,280.69,48,True
+Maroon Slim Suit,Clothing,Suit,Maroon,34,Formal,Slim,Cotton,Men,All Season,5899,3267.61,72,False
+Red Straight T-Shirt,Clothing,T-Shirt,Red,30,Sporty,Straight,Rayon,Unisex,All Season,649,386.48,81,False
+Red Slim Shirt,Clothing,Shirt,Red,S,Sporty,Slim,Linen,Women,Festive,899,494.77,91,False
+White Regular Jeans,Clothing,Jeans,White,34,Ethnic,Regular,Rayon,Unisex,Festive,1349,822.28,58,False
+White Relaxed Suit,Clothing,Suit,White,S,Formal,Relaxed,Polyester,Unisex,All Season,4749,2939.43,34,False
+White Regular T-Shirt,Clothing,T-Shirt,White,M,Minimal,Regular,Denim,Men,Festive,449,224.22,61,False
+Green Slim Jacket,Clothing,Jacket,Green,XXL,Minimal,Slim,Fleece,Women,Summer,1499,742.0,87,False
+White Straight Suit,Clothing,Suit,White,XXL,Casual,Straight,Linen,Men,Summer,7599,3491.35,146,False
+Navy Oversized Shirt,Clothing,Shirt,Navy,M,Streetwear,Oversized,Rayon,Women,Winter,1449,965.77,26,False
+Black Oversized Jeans,Clothing,Jeans,Black,S,Minimal,Oversized,Fleece,Unisex,Festive,1099,678.71,15,True
+Red Regular Jeans,Clothing,Jeans,Red,XS,Streetwear,Regular,Fleece,Women,All Season,1599,1048.72,92,False
+Red Relaxed Jacket,Clothing,Jacket,Red,36,Ethnic,Relaxed,Polyester,Men,Winter,2649,1350.2,134,False
+Navy Regular Jacket,Clothing,Jacket,Navy,30,Sporty,Regular,Rayon,Unisex,Festive,2349,1447.44,28,True
+Blue Slim Suit,Clothing,Suit,Blue,34,Casual,Slim,Polyester,Unisex,All Season,2999,2008.47,91,False
+Beige Relaxed T-Shirt,Clothing,T-Shirt,Beige,36,Casual,Relaxed,Cotton,Men,Summer,449,239.99,149,True
+Black Relaxed Shorts,Clothing,Shorts,Black,XXL,Casual,Relaxed,Linen,Women,Winter,849,555.1,144,False
+Brown Oversized Shorts,Clothing,Shorts,Brown,30,Sporty,Oversized,Denim,Unisex,All Season,949,490.47,74,False
+Beige Relaxed Shirt,Clothing,Shirt,Beige,S,Sporty,Relaxed,Polyester,Unisex,Winter,999,563.61,90,False
+Maroon Regular Hoodie,Clothing,Hoodie,Maroon,XXL,Ethnic,Regular,Cotton,Unisex,All Season,1649,933.96,36,True
+Black Oversized Suit,Clothing,Suit,Black,L,Minimal,Oversized,Cotton,Women,Winter,4899,2471.8,75,False
+Blue Regular T-Shirt,Clothing,T-Shirt,Blue,L,Minimal,Regular,Fleece,Women,Festive,899,460.18,103,False
+Brown Oversized T-Shirt,Clothing,T-Shirt,Brown,XXL,Formal,Oversized,Cotton,Men,Winter,599,405.41,23,False
+Black Relaxed Shorts,Clothing,Shorts,Black,32,Sporty,Relaxed,Linen,Unisex,Festive,949,548.99,76,True
+Navy Regular Jeans,Clothing,Jeans,Navy,XL,Casual,Regular,Polyester,Women,All Season,2099,1236.61,94,False
+Navy Regular Shirt,Clothing,Shirt,Navy,30,Streetwear,Regular,Polyester,Unisex,All Season,1249,806.46,39,False
+Grey Relaxed Shirt,Clothing,Shirt,Grey,XXL,Casual,Relaxed,Linen,Women,Festive,1549,858.1,13,False
+Grey Straight Jacket,Clothing,Jacket,Grey,XXL,Formal,Straight,Linen,Men,Winter,2749,1414.56,73,False
+Brown Slim T-Shirt,Clothing,T-Shirt,Brown,32,Sporty,Slim,Polyester,Unisex,Summer,399,225.2,104,False
+Brown Oversized Hoodie,Clothing,Hoodie,Brown,L,Minimal,Oversized,Denim,Men,Winter,1599,878.79,125,False
+Blue Straight Hoodie,Clothing,Hoodie,Blue,34,Sporty,Straight,Rayon,Women,All Season,2099,1013.78,7,False
+Grey Straight T-Shirt,Clothing,T-Shirt,Grey,XXL,Formal,Straight,Rayon,Men,Summer,549,356.0,138,True
+Grey Straight Suit,Clothing,Suit,Grey,L,Streetwear,Straight,Linen,Men,Winter,3549,2066.95,35,False
+Red Regular Hoodie,Clothing,Hoodie,Red,XS,Minimal,Regular,Fleece,Men,All Season,1149,554.59,98,False
+Blue Oversized T-Shirt,Clothing,T-Shirt,Blue,XXL,Casual,Oversized,Linen,Women,Festive,399,215.48,9,True
+Blue Slim Jacket,Clothing,Jacket,Blue,XXL,Streetwear,Slim,Denim,Women,Festive,2599,1239.38,72,False
+Black Relaxed Hoodie,Clothing,Hoodie,Black,XL,Formal,Relaxed,Cotton,Unisex,Winter,1149,730.88,4,False
+Black Straight Suit,Clothing,Suit,Black,XXL,Sporty,Straight,Fleece,Men,Festive,5399,3264.76,117,False
+White Relaxed Suit,Clothing,Suit,White,XS,Formal,Relaxed,Cotton,Women,All Season,5199,3200.77,19,False
+Beige Slim T-Shirt,Clothing,T-Shirt,Beige,L,Minimal,Slim,Rayon,Men,Festive,749,505.51,129,False
+Red Relaxed Jacket,Clothing,Jacket,Red,XL,Formal,Relaxed,Rayon,Unisex,Festive,1499,875.19,34,False
+Brown Oversized Suit,Clothing,Suit,Brown,XL,Formal,Oversized,Polyester,Women,All Season,3149,2038.39,132,False
+Navy Straight Shorts,Clothing,Shorts,Navy,L,Casual,Straight,Linen,Men,Winter,399,238.93,44,False
+Brown Regular Jacket,Clothing,Jacket,Brown,36,Casual,Regular,Fleece,Men,Festive,1999,934.31,48,False
+Red Slim T-Shirt,Clothing,T-Shirt,Red,36,Streetwear,Slim,Cotton,Unisex,All Season,499,314.63,146,True
+Grey Regular T-Shirt,Clothing,T-Shirt,Grey,32,Casual,Regular,Polyester,Men,Festive,849,520.29,116,False
+Grey Oversized Suit,Clothing,Suit,Grey,34,Sporty,Oversized,Fleece,Men,Summer,4949,2659.23,58,False
+Red Oversized Jeans,Clothing,Jeans,Red,L,Minimal,Oversized,Linen,Unisex,Winter,1049,708.34,67,False
+Red Regular Jacket,Clothing,Jacket,Red,30,Formal,Regular,Rayon,Men,Winter,2649,1670.04,104,False
+Red Straight Jeans,Clothing,Jeans,Red,30,Formal,Straight,Rayon,Women,Festive,1699,768.51,69,False
+Blue Oversized Shirt,Clothing,Shirt,Blue,XS,Minimal,Oversized,Polyester,Unisex,Summer,1349,672.45,5,False
+Black Straight Jeans,Clothing,Jeans,Black,L,Ethnic,Straight,Rayon,Men,All Season,1649,765.32,98,False
+Grey Relaxed Shirt,Clothing,Shirt,Grey,XXL,Ethnic,Relaxed,Polyester,Women,Festive,799,380.74,17,True
+White Regular Jeans,Clothing,Jeans,White,32,Minimal,Regular,Cotton,Unisex,Summer,1299,748.7,66,False
+Green Oversized T-Shirt,Clothing,T-Shirt,Green,30,Ethnic,Oversized,Fleece,Unisex,Winter,549,254.09,137,False
+Red Slim Jacket,Clothing,Jacket,Red,S,Streetwear,Slim,Polyester,Men,All Season,2699,1637.14,35,True
+Brown Regular Jacket,Clothing,Jacket,Brown,32,Streetwear,Regular,Polyester,Men,Festive,3349,1560.29,18,False
+Black Slim Shorts,Clothing,Shorts,Black,XL,Casual,Slim,Cotton,Unisex,Winter,649,437.24,110,True
+Maroon Slim Jeans,Clothing,Jeans,Maroon,36,Sporty,Slim,Cotton,Women,Summer,1749,1193.47,143,False
+Maroon Oversized Jacket,Clothing,Jacket,Maroon,36,Minimal,Oversized,Denim,Unisex,Winter,3549,2421.79,23,False
+Navy Oversized Suit,Clothing,Suit,Navy,XS,Sporty,Oversized,Cotton,Men,Winter,5099,2468.45,37,False
+Navy Straight Shorts,Clothing,Shorts,Navy,L,Formal,Straight,Rayon,Men,All Season,949,618.9,2,False
+Black Slim Suit,Clothing,Suit,Black,M,Formal,Slim,Polyester,Men,Summer,7599,4980.85,32,False
+Black Slim Shirt,Clothing,Shirt,Black,XL,Streetwear,Slim,Cotton,Men,Summer,699,388.45,52,False
+Navy Slim T-Shirt,Clothing,T-Shirt,Navy,34,Streetwear,Slim,Cotton,Men,Festive,799,541.29,123,False
+Beige Slim Shirt,Clothing,Shirt,Beige,XXL,Ethnic,Slim,Denim,Men,All Season,749,409.06,34,False
+Black Regular Suit,Clothing,Suit,Black,S,Streetwear,Regular,Cotton,Women,All Season,6999,4205.5,63,False
+Beige Slim Suit,Clothing,Suit,Beige,XS,Casual,Slim,Rayon,Unisex,Winter,9649,5127.16,110,True
+Brown Relaxed Jacket,Clothing,Jacket,Brown,36,Casual,Relaxed,Rayon,Unisex,All Season,1999,1180.55,21,False
+Navy Slim Shirt,Clothing,Shirt,Navy,L,Ethnic,Slim,Polyester,Women,Festive,1649,872.35,24,False
+Black Slim Jacket,Clothing,Jacket,Black,32,Streetwear,Slim,Rayon,Unisex,Summer,2699,1268.02,58,True
+Red Regular T-Shirt,Clothing,T-Shirt,Red,XL,Sporty,Regular,Denim,Men,All Season,799,505.24,27,False
+Beige Oversized T-Shirt,Clothing,T-Shirt,Beige,36,Casual,Oversized,Rayon,Unisex,Winter,399,218.87,79,False
+Green Relaxed T-Shirt,Clothing,T-Shirt,Green,30,Minimal,Relaxed,Cotton,Men,Winter,899,618.22,144,False
+Red Straight T-Shirt,Clothing,T-Shirt,Red,XXL,Streetwear,Straight,Linen,Men,Summer,649,384.42,83,False
+Red Oversized T-Shirt,Clothing,T-Shirt,Red,XXL,Casual,Oversized,Cotton,Men,Winter,599,399.89,35,True
+White Relaxed Hoodie,Clothing,Hoodie,White,32,Casual,Relaxed,Denim,Unisex,All Season,1999,1017.41,126,False
+Beige Straight T-Shirt,Clothing,T-Shirt,Beige,34,Ethnic,Straight,Rayon,Unisex,Winter,949,476.55,52,False
+Brown Regular Shorts,Clothing,Shorts,Brown,30,Casual,Regular,Rayon,Men,Festive,699,377.5,45,False
+Black Regular Suit,Clothing,Suit,Black,30,Streetwear,Regular,Cotton,Women,All Season,6699,4577.79,8,True
+Navy Straight Jeans,Clothing,Jeans,Navy,32,Casual,Straight,Denim,Unisex,Summer,2099,977.43,143,False
+Black Relaxed T-Shirt,Clothing,T-Shirt,Black,32,Casual,Relaxed,Denim,Women,Winter,649,420.87,10,False
+Blue Oversized T-Shirt,Clothing,T-Shirt,Blue,S,Formal,Oversized,Linen,Women,Festive,799,444.11,59,False
+Green Regular Shorts,Clothing,Shorts,Green,M,Minimal,Regular,Denim,Men,Festive,899,478.82,59,False
+Navy Slim Hoodie,Clothing,Hoodie,Navy,30,Minimal,Slim,Rayon,Unisex,Festive,1299,872.68,11,False
+White Straight Hoodie,Clothing,Hoodie,White,XXL,Minimal,Straight,Fleece,Women,Winter,1149,623.85,99,False
+Grey Relaxed Shorts,Clothing,Shorts,Grey,XXL,Sporty,Relaxed,Denim,Men,Festive,549,294.85,55,False
+Green Relaxed Jeans,Clothing,Jeans,Green,L,Formal,Relaxed,Rayon,Men,Festive,1549,878.38,69,False
+Navy Slim T-Shirt,Clothing,T-Shirt,Navy,36,Casual,Slim,Denim,Men,Winter,799,449.09,101,False
+Maroon Relaxed Shorts,Clothing,Shorts,Maroon,30,Casual,Relaxed,Linen,Women,Winter,549,357.82,129,True
+White Slim Hoodie,Clothing,Hoodie,White,36,Minimal,Slim,Linen,Unisex,Winter,2149,1030.13,40,False
+Green Straight Suit,Clothing,Suit,Green,30,Streetwear,Straight,Linen,Men,Winter,3949,2208.33,33,False
+Grey Straight Suit,Clothing,Suit,Grey,XXL,Ethnic,Straight,Rayon,Women,All Season,7249,3882.91,70,False
+Navy Slim Jacket,Clothing,Jacket,Navy,XL,Formal,Slim,Linen,Men,Summer,3949,2702.2,5,True
+White Regular T-Shirt,Clothing,T-Shirt,White,L,Sporty,Regular,Polyester,Women,Summer,549,265.45,136,False
+Red Relaxed Shorts,Clothing,Shorts,Red,S,Formal,Relaxed,Denim,Women,Winter,849,427.66,56,False
+Red Slim Shorts,Clothing,Shorts,Red,S,Casual,Slim,Fleece,Unisex,All Season,449,265.98,100,False
+White Regular Shirt,Clothing,Shirt,White,30,Casual,Regular,Rayon,Women,Festive,1549,1074.81,44,False
+White Slim Shirt,Clothing,Shirt,White,30,Ethnic,Slim,Rayon,Unisex,Festive,999,521.61,83,False
+Brown Slim Shorts,Clothing,Shorts,Brown,XS,Minimal,Slim,Linen,Women,Winter,499,281.5,109,False
+Maroon Oversized Suit,Clothing,Suit,Maroon,XXL,Sporty,Oversized,Fleece,Women,Festive,9099,5831.6,112,False
+Grey Slim T-Shirt,Clothing,T-Shirt,Grey,34,Sporty,Slim,Rayon,Women,All Season,949,437.09,142,False
+Red Straight Shorts,Clothing,Shorts,Red,32,Streetwear,Straight,Denim,Men,All Season,449,286.59,76,False
+Navy Relaxed Suit,Clothing,Suit,Navy,36,Ethnic,Relaxed,Cotton,Women,Festive,8449,5278.37,105,False
+Maroon Straight Shirt,Clothing,Shirt,Maroon,XL,Ethnic,Straight,Denim,Women,Winter,699,455.4,54,True
+Red Oversized Hoodie,Clothing,Hoodie,Red,XXL,Sporty,Oversized,Denim,Men,Festive,1849,1030.66,90,False
+Green Oversized Shorts,Clothing,Shorts,Green,36,Formal,Oversized,Polyester,Men,All Season,499,327.45,30,False
+Navy Regular Suit,Clothing,Suit,Navy,36,Streetwear,Regular,Fleece,Unisex,Summer,9699,4801.47,98,False
+Grey Slim Jeans,Clothing,Jeans,Grey,XS,Sporty,Slim,Linen,Unisex,Summer,1599,1036.51,147,False
+Navy Relaxed Shorts,Clothing,Shorts,Navy,36,Casual,Relaxed,Rayon,Women,Winter,649,314.07,101,False
+Brown Straight Jacket,Clothing,Jacket,Brown,34,Formal,Straight,Rayon,Women,Winter,2949,1746.25,70,False
+Blue Relaxed Jeans,Clothing,Jeans,Blue,XS,Sporty,Relaxed,Cotton,Women,Festive,1799,971.41,56,True
+Green Regular Suit,Clothing,Suit,Green,XXL,Formal,Regular,Fleece,Women,Summer,9749,5316.77,28,False
+Red Regular Shorts,Clothing,Shorts,Red,32,Minimal,Regular,Polyester,Women,Summer,599,290.58,78,False
+Green Straight Hoodie,Clothing,Hoodie,Green,XXL,Sporty,Straight,Fleece,Women,Summer,1349,783.62,120,False
+Maroon Regular Jacket,Clothing,Jacket,Maroon,XL,Sporty,Regular,Linen,Unisex,Summer,2749,1592.16,49,False
+Beige Relaxed Hoodie,Clothing,Hoodie,Beige,36,Formal,Relaxed,Polyester,Women,Summer,2099,1359.46,91,False
+Beige Oversized Jacket,Clothing,Jacket,Beige,M,Formal,Oversized,Cotton,Men,Summer,3449,2334.29,61,False
+Green Straight Shorts,Clothing,Shorts,Green,L,Ethnic,Straight,Rayon,Men,Festive,799,417.76,121,False
+Green Slim Shorts,Clothing,Shorts,Green,34,Streetwear,Slim,Polyester,Men,Winter,449,313.46,144,False
+Navy Straight Jacket,Clothing,Jacket,Navy,XL,Minimal,Straight,Polyester,Women,All Season,1549,754.21,99,True
+White Oversized T-Shirt,Clothing,T-Shirt,White,30,Sporty,Oversized,Rayon,Men,Festive,799,460.95,50,False
+White Relaxed Jeans,Clothing,Jeans,White,34,Casual,Relaxed,Rayon,Men,All Season,1599,875.72,37,False
+Grey Regular Jeans,Clothing,Jeans,Grey,30,Formal,Regular,Denim,Men,Festive,2049,1390.63,31,False
+White Slim Shirt,Clothing,Shirt,White,36,Streetwear,Slim,Rayon,Women,Festive,1699,1094.11,128,False
+Red Straight Jeans,Clothing,Jeans,Red,L,Ethnic,Straight,Rayon,Unisex,Winter,1949,917.15,63,False
+Navy Slim Hoodie,Clothing,Hoodie,Navy,34,Sporty,Slim,Polyester,Unisex,All Season,1549,879.52,111,False
+Beige Regular Shorts,Clothing,Shorts,Beige,32,Casual,Regular,Fleece,Women,Summer,799,475.93,110,False
+Grey Oversized Suit,Clothing,Suit,Grey,S,Minimal,Oversized,Denim,Men,Summer,4499,2577.34,86,False
+White Straight Shirt,Clothing,Shirt,White,S,Sporty,Straight,Linen,Men,Festive,1149,796.03,62,False
+Maroon Oversized Shirt,Clothing,Shirt,Maroon,36,Sporty,Oversized,Cotton,Unisex,Summer,1299,842.25,10,True
+Navy Slim T-Shirt,Clothing,T-Shirt,Navy,XXL,Minimal,Slim,Rayon,Men,Summer,949,448.16,53,True
+White Slim Shorts,Clothing,Shorts,White,M,Casual,Slim,Fleece,Unisex,Winter,799,463.33,48,False
+Brown Straight T-Shirt,Clothing,T-Shirt,Brown,30,Formal,Straight,Denim,Men,All Season,449,279.89,133,False
+Black Oversized Shorts,Clothing,Shorts,Black,M,Sporty,Oversized,Denim,Unisex,Summer,499,285.26,106,False
+Green Regular Shorts,Clothing,Shorts,Green,S,Streetwear,Regular,Cotton,Women,Winter,499,331.02,133,False
+Brown Relaxed Shorts,Clothing,Shorts,Brown,30,Sporty,Relaxed,Cotton,Unisex,Summer,499,273.89,123,False
+Maroon Relaxed T-Shirt,Clothing,T-Shirt,Maroon,XXL,Ethnic,Relaxed,Polyester,Women,Winter,649,438.17,88,False
+Beige Relaxed Shorts,Clothing,Shorts,Beige,30,Minimal,Relaxed,Polyester,Unisex,Festive,949,456.06,88,False
+White Relaxed Jacket,Clothing,Jacket,White,S,Sporty,Relaxed,Denim,Unisex,Winter,2049,1136.56,36,False
+White Regular Suit,Clothing,Suit,White,M,Formal,Regular,Linen,Men,Winter,7249,4701.97,136,False
+Green Oversized T-Shirt,Clothing,T-Shirt,Green,S,Casual,Oversized,Cotton,Men,Summer,449,314.15,45,False
+White Relaxed Hoodie,Clothing,Hoodie,White,S,Sporty,Relaxed,Linen,Women,Summer,1249,855.25,11,True
+Red Slim Shorts,Clothing,Shorts,Red,XL,Sporty,Slim,Fleece,Women,Winter,549,356.27,34,False
+Blue Regular Jacket,Clothing,Jacket,Blue,XXL,Casual,Regular,Rayon,Men,Winter,3499,2045.09,71,False
+Grey Slim Jeans,Clothing,Jeans,Grey,32,Formal,Slim,Rayon,Women,All Season,999,491.57,6,False
+Maroon Oversized Jeans,Clothing,Jeans,Maroon,XS,Ethnic,Oversized,Fleece,Men,All Season,2199,997.73,115,False
+Maroon Regular Suit,Clothing,Suit,Maroon,32,Streetwear,Regular,Denim,Women,Festive,7649,3652.63,110,True
+Blue Slim Jacket,Clothing,Jacket,Blue,XL,Casual,Slim,Cotton,Men,Winter,3049,1582.75,116,True
+Red Straight T-Shirt,Clothing,T-Shirt,Red,XL,Minimal,Straight,Denim,Women,Winter,849,423.29,106,False
+Green Relaxed Suit,Clothing,Suit,Green,S,Streetwear,Relaxed,Cotton,Men,Festive,8399,4739.9,39,True
+Black Slim Jacket,Clothing,Jacket,Black,S,Ethnic,Slim,Rayon,Women,Summer,1649,1149.59,29,False
+Beige Oversized Jeans,Clothing,Jeans,Beige,M,Minimal,Oversized,Denim,Men,Winter,1749,895.26,77,False
+Black Relaxed T-Shirt,Clothing,T-Shirt,Black,30,Sporty,Relaxed,Polyester,Women,Festive,399,189.38,89,False
+Grey Oversized Suit,Clothing,Suit,Grey,32,Streetwear,Oversized,Polyester,Women,Winter,9749,5342.73,91,False
+Brown Oversized Jeans,Clothing,Jeans,Brown,XXL,Formal,Oversized,Denim,Women,Festive,1549,920.97,133,False
+Brown Relaxed Jeans,Clothing,Jeans,Brown,S,Streetwear,Relaxed,Cotton,Women,Winter,1149,684.45,26,False
+Maroon Slim Suit,Clothing,Suit,Maroon,XL,Minimal,Slim,Denim,Men,Winter,8449,4446.71,135,True
+Red Oversized Suit,Clothing,Suit,Red,32,Casual,Oversized,Polyester,Unisex,All Season,8149,5066.79,34,False
+Beige Straight Shorts,Clothing,Shorts,Beige,XXL,Ethnic,Straight,Polyester,Women,Summer,449,202.32,27,False
+Beige Regular Shorts,Clothing,Shorts,Beige,M,Sporty,Regular,Rayon,Men,All Season,899,626.96,130,False
+Red Oversized Suit,Clothing,Suit,Red,36,Streetwear,Oversized,Denim,Women,Festive,9549,5277.87,34,False
+Grey Straight Jacket,Clothing,Jacket,Grey,XXL,Casual,Straight,Cotton,Unisex,Winter,2099,1424.41,10,True
+Red Regular Jeans,Clothing,Jeans,Red,30,Sporty,Regular,Rayon,Men,Winter,2449,1643.72,84,False
+Beige Slim Suit,Clothing,Suit,Beige,S,Sporty,Slim,Fleece,Women,All Season,9899,6591.38,126,False
+Red Regular Jeans,Clothing,Jeans,Red,S,Streetwear,Regular,Polyester,Men,All Season,1099,673.57,99,False
+Blue Relaxed T-Shirt,Clothing,T-Shirt,Blue,30,Ethnic,Relaxed,Linen,Men,All Season,499,281.05,23,False
+Maroon Straight T-Shirt,Clothing,T-Shirt,Maroon,30,Sporty,Straight,Fleece,Unisex,Winter,549,352.51,33,False
+Blue Slim Suit,Clothing,Suit,Blue,XXL,Casual,Slim,Fleece,Unisex,Summer,4349,2054.28,75,True
+Beige Regular Suit,Clothing,Suit,Beige,M,Streetwear,Regular,Fleece,Men,Winter,4249,2686.79,59,False
+White Relaxed Hoodie,Clothing,Hoodie,White,36,Minimal,Relaxed,Cotton,Women,Winter,2049,1026.2,64,False
+Blue Regular Jeans,Clothing,Jeans,Blue,XL,Sporty,Regular,Linen,Unisex,Winter,1549,742.43,123,False
+Black Straight Jeans,Clothing,Jeans,Black,34,Casual,Straight,Denim,Men,Winter,1399,716.53,90,False
+Brown Relaxed Jacket,Clothing,Jacket,Brown,M,Sporty,Relaxed,Linen,Men,Festive,3599,2268.4,85,False
+Blue Oversized Shorts,Clothing,Shorts,Blue,XS,Formal,Oversized,Cotton,Unisex,Festive,899,614.62,4,False
+White Slim Suit,Clothing,Suit,White,XXL,Casual,Slim,Polyester,Unisex,Winter,4049,1949.71,41,False
+Navy Regular Suit,Clothing,Suit,Navy,XL,Sporty,Regular,Denim,Men,Winter,8199,5197.84,123,False
+Red Relaxed Hoodie,Clothing,Hoodie,Red,32,Casual,Relaxed,Rayon,Men,Festive,2049,1170.29,118,False
+Brown Relaxed Shirt,Clothing,Shirt,Brown,34,Ethnic,Relaxed,Cotton,Unisex,Winter,1249,825.37,33,False
+Green Regular Jeans,Clothing,Jeans,Green,XS,Minimal,Regular,Linen,Women,Winter,1949,1086.4,63,True
+Navy Regular Jeans,Clothing,Jeans,Navy,XL,Ethnic,Regular,Rayon,Women,All Season,1499,739.51,121,True
+Grey Straight Jeans,Clothing,Jeans,Grey,32,Minimal,Straight,Linen,Women,All Season,2149,1174.49,28,True
+White Relaxed Jacket,Clothing,Jacket,White,XXL,Streetwear,Relaxed,Fleece,Unisex,All Season,1999,1298.1,63,False
+Brown Slim Suit,Clothing,Suit,Brown,M,Formal,Slim,Fleece,Men,Festive,6149,3530.06,105,False
+Grey Slim Shirt,Clothing,Shirt,Grey,34,Minimal,Slim,Linen,Men,Summer,899,521.11,130,False
+Black Straight Hoodie,Clothing,Hoodie,Black,XXL,Sporty,Straight,Denim,Men,Winter,1949,1257.2,115,False
+Black Regular Jeans,Clothing,Jeans,Black,XL,Sporty,Regular,Cotton,Women,Summer,2399,1296.3,18,True
+Red Relaxed Jeans,Clothing,Jeans,Red,L,Sporty,Relaxed,Fleece,Women,All Season,1149,663.45,77,True
+Brown Relaxed Suit,Clothing,Suit,Brown,30,Casual,Relaxed,Polyester,Women,All Season,4849,3334.54,61,True
+Grey Relaxed Shorts,Clothing,Shorts,Grey,30,Sporty,Relaxed,Linen,Unisex,Winter,899,625.22,108,False
+White Straight Suit,Clothing,Suit,White,M,Streetwear,Straight,Fleece,Men,Festive,9149,4717.73,6,False
+White Relaxed Jeans,Clothing,Jeans,White,XXL,Minimal,Relaxed,Cotton,Men,Festive,1799,812.02,19,False
+Brown Relaxed Hoodie,Clothing,Hoodie,Brown,36,Casual,Relaxed,Polyester,Unisex,Festive,1799,1210.31,74,False
+Blue Straight Jacket,Clothing,Jacket,Blue,M,Ethnic,Straight,Cotton,Women,All Season,2649,1209.22,73,False
+Red Oversized Shorts,Clothing,Shorts,Red,30,Streetwear,Oversized,Denim,Unisex,Summer,849,531.55,53,False
+Brown Oversized Shirt,Clothing,Shirt,Brown,S,Streetwear,Oversized,Denim,Unisex,All Season,1149,564.36,125,False
+Beige Relaxed Jeans,Clothing,Jeans,Beige,XS,Formal,Relaxed,Fleece,Women,Festive,1199,685.52,27,False
+Grey Relaxed T-Shirt,Clothing,T-Shirt,Grey,XXL,Streetwear,Relaxed,Denim,Unisex,All Season,849,575.67,21,False
+Green Relaxed Shirt,Clothing,Shirt,Green,XXL,Minimal,Relaxed,Rayon,Unisex,Summer,1549,1038.55,31,False
+Brown Straight Shirt,Clothing,Shirt,Brown,30,Ethnic,Straight,Polyester,Men,Summer,1649,840.07,82,False
+Navy Oversized Jeans,Clothing,Jeans,Navy,34,Sporty,Oversized,Polyester,Men,All Season,1099,718.35,29,False
+Beige Regular Hoodie,Clothing,Hoodie,Beige,XXL,Minimal,Regular,Cotton,Unisex,Summer,1399,815.59,25,False
+Blue Straight Jeans,Clothing,Jeans,Blue,L,Streetwear,Straight,Linen,Women,Winter,1399,710.73,58,True
+Black Slim Jacket,Clothing,Jacket,Black,XL,Formal,Slim,Linen,Women,Winter,3199,1542.99,80,False
+Grey Regular Shirt,Clothing,Shirt,Grey,XL,Streetwear,Regular,Linen,Women,All Season,1699,869.76,146,False
+White Oversized Hoodie,Clothing,Hoodie,White,XXL,Streetwear,Oversized,Denim,Women,Winter,1649,975.27,100,True
+Maroon Straight Jacket,Clothing,Jacket,Maroon,M,Formal,Straight,Cotton,Men,Winter,3949,2435.88,82,False
+Black Slim Hoodie,Clothing,Hoodie,Black,S,Streetwear,Slim,Linen,Women,Summer,2349,1506.85,77,False
+White Regular Shirt,Clothing,Shirt,White,30,Casual,Regular,Cotton,Unisex,Festive,1399,776.33,97,True
+Grey Straight Shorts,Clothing,Shorts,Grey,M,Formal,Straight,Cotton,Women,Summer,749,451.08,19,True
+White Relaxed Jeans,Clothing,Jeans,White,L,Minimal,Relaxed,Linen,Men,Winter,2399,1370.06,85,False
+Grey Relaxed Jeans,Clothing,Jeans,Grey,S,Streetwear,Relaxed,Rayon,Men,All Season,1249,810.7,102,False
+Red Regular Shorts,Clothing,Shorts,Red,S,Casual,Regular,Rayon,Men,All Season,649,421.96,88,True
+White Straight Jacket,Clothing,Jacket,White,34,Formal,Straight,Polyester,Men,Winter,2249,1508.64,131,False
+Beige Relaxed Shirt,Clothing,Shirt,Beige,XS,Formal,Relaxed,Polyester,Women,Summer,1349,727.39,139,False
+Grey Slim Jeans,Clothing,Jeans,Grey,34,Streetwear,Slim,Rayon,Women,All Season,2349,1132.41,103,False
+Green Oversized Shorts,Clothing,Shorts,Green,XL,Formal,Oversized,Cotton,Men,Summer,599,352.29,13,False
+Red Straight Jacket,Clothing,Jacket,Red,L,Casual,Straight,Linen,Women,Winter,2699,1847.37,91,False
+Beige Straight Jacket,Clothing,Jacket,Beige,XL,Sporty,Straight,Denim,Unisex,All Season,2299,1316.93,0,False
+Maroon Regular Shirt,Clothing,Shirt,Maroon,S,Ethnic,Regular,Polyester,Women,All Season,799,432.44,17,False
+Grey Regular T-Shirt,Clothing,T-Shirt,Grey,XS,Sporty,Regular,Polyester,Women,Summer,649,392.62,143,False
+Maroon Relaxed Hoodie,Clothing,Hoodie,Maroon,32,Casual,Relaxed,Cotton,Women,All Season,1949,1241.82,78,False
+Brown Relaxed Shorts,Clothing,Shorts,Brown,XS,Ethnic,Relaxed,Cotton,Unisex,Summer,849,465.91,125,False
+Grey Regular T-Shirt,Clothing,T-Shirt,Grey,L,Streetwear,Regular,Cotton,Women,All Season,499,283.59,143,False
+Green Regular Suit,Clothing,Suit,Green,S,Minimal,Regular,Cotton,Men,All Season,5399,3211.89,75,False
+Navy Slim Shorts,Clothing,Shorts,Navy,32,Streetwear,Slim,Fleece,Women,All Season,449,253.7,135,False
+Black Regular Hoodie,Clothing,Hoodie,Black,M,Casual,Regular,Linen,Women,Winter,1049,721.28,131,True
+Blue Relaxed Jeans,Clothing,Jeans,Blue,30,Casual,Relaxed,Fleece,Unisex,All Season,2049,1157.53,93,False
+Blue Regular Suit,Clothing,Suit,Blue,XXL,Sporty,Regular,Denim,Men,Festive,7749,5212.61,57,False
+Red Relaxed Jacket,Clothing,Jacket,Red,XS,Sporty,Relaxed,Denim,Unisex,Summer,3249,2133.77,72,False
+Beige Slim Shorts,Clothing,Shorts,Beige,30,Sporty,Slim,Fleece,Unisex,Winter,549,344.19,33,True
+Beige Slim Suit,Clothing,Suit,Beige,30,Sporty,Slim,Cotton,Women,Festive,3249,2183.8,13,False
+Green Oversized Jeans,Clothing,Jeans,Green,L,Ethnic,Oversized,Fleece,Unisex,Summer,2299,1050.97,3,False
+Brown Straight Shirt,Clothing,Shirt,Brown,30,Sporty,Straight,Linen,Unisex,All Season,699,422.74,13,True
+Blue Relaxed T-Shirt,Clothing,T-Shirt,Blue,XXL,Casual,Relaxed,Fleece,Men,Winter,849,447.82,71,False
+Beige Oversized Shirt,Clothing,Shirt,Beige,36,Formal,Oversized,Polyester,Women,Summer,849,416.39,16,False
+Beige Relaxed Shorts,Clothing,Shorts,Beige,XXL,Formal,Relaxed,Polyester,Women,Winter,899,627.12,5,False
+Green Relaxed Jeans,Clothing,Jeans,Green,32,Casual,Relaxed,Rayon,Men,Festive,1699,1128.2,23,False
+Grey Slim Hoodie,Clothing,Hoodie,Grey,36,Formal,Slim,Linen,Unisex,Winter,1849,1287.79,65,False
+Grey Regular Hoodie,Clothing,Hoodie,Grey,34,Minimal,Regular,Polyester,Women,All Season,2299,1244.8,61,False
+Beige Oversized Shorts,Clothing,Shorts,Beige,XS,Streetwear,Oversized,Polyester,Women,All Season,949,629.91,61,False
+Red Straight Shorts,Clothing,Shorts,Red,L,Minimal,Straight,Cotton,Women,Summer,899,412.57,66,True
+Red Straight Shorts,Clothing,Shorts,Red,XS,Minimal,Straight,Fleece,Unisex,Winter,499,241.67,84,True
+Green Relaxed Jacket,Clothing,Jacket,Green,32,Ethnic,Relaxed,Cotton,Women,Summer,1499,1048.1,45,False
+Blue Straight Hoodie,Clothing,Hoodie,Blue,L,Casual,Straight,Fleece,Women,Winter,2149,1043.18,101,False
+Maroon Relaxed T-Shirt,Clothing,T-Shirt,Maroon,30,Casual,Relaxed,Denim,Unisex,All Season,949,639.11,21,False
+Blue Relaxed T-Shirt,Clothing,T-Shirt,Blue,L,Formal,Relaxed,Polyester,Men,Festive,399,209.63,103,True
+Blue Relaxed Jacket,Clothing,Jacket,Blue,XL,Sporty,Relaxed,Cotton,Unisex,Festive,2599,1405.67,66,True
+Grey Straight Jeans,Clothing,Jeans,Grey,36,Formal,Straight,Polyester,Unisex,Winter,2249,1352.71,97,False
+Black Straight Shorts,Clothing,Shorts,Black,M,Ethnic,Straight,Polyester,Unisex,All Season,949,534.09,137,True
+Green Slim Jeans,Clothing,Jeans,Green,XXL,Ethnic,Slim,Linen,Men,Winter,1949,972.39,147,False
+Red Straight Jeans,Clothing,Jeans,Red,36,Minimal,Straight,Fleece,Unisex,Summer,999,595.55,119,True
+Green Relaxed Shorts,Clothing,Shorts,Green,32,Sporty,Relaxed,Rayon,Women,All Season,499,236.24,102,False
+White Straight Jacket,Clothing,Jacket,White,M,Casual,Straight,Rayon,Unisex,Festive,2199,996.81,98,False
+Brown Slim Jacket,Clothing,Jacket,Brown,30,Minimal,Slim,Denim,Men,All Season,3549,1660.07,99,False
+Green Straight Jacket,Clothing,Jacket,Green,30,Minimal,Straight,Polyester,Men,Festive,2749,1243.59,19,False
+Black Relaxed Jacket,Clothing,Jacket,Black,34,Ethnic,Relaxed,Denim,Women,Festive,1599,919.16,135,False
+Brown Slim Jacket,Clothing,Jacket,Brown,XS,Streetwear,Slim,Rayon,Women,Festive,2049,1031.48,135,False
+Black Oversized Shirt,Clothing,Shirt,Black,30,Casual,Oversized,Cotton,Unisex,Festive,1749,1224.05,80,True
+Blue Slim Shorts,Clothing,Shorts,Blue,34,Ethnic,Slim,Cotton,Men,Winter,649,362.01,140,True
+Black Relaxed Hoodie,Clothing,Hoodie,Black,XXL,Minimal,Relaxed,Fleece,Women,Festive,1399,840.88,112,False
+Green Slim Jacket,Clothing,Jacket,Green,S,Ethnic,Slim,Cotton,Women,Festive,2699,1572.24,65,False
+Beige Slim Jeans,Clothing,Jeans,Beige,32,Sporty,Slim,Polyester,Unisex,Festive,1699,1096.08,69,True
+Green Relaxed Shirt,Clothing,Shirt,Green,S,Ethnic,Relaxed,Rayon,Men,Summer,1699,1033.26,134,False
+White Oversized Shirt,Clothing,Shirt,White,M,Casual,Oversized,Fleece,Unisex,Summer,799,392.15,96,False
+Navy Regular Shirt,Clothing,Shirt,Navy,M,Streetwear,Regular,Polyester,Men,All Season,1499,1037.77,13,False
+Beige Regular T-Shirt,Clothing,T-Shirt,Beige,34,Sporty,Regular,Rayon,Unisex,Festive,649,395.76,32,True
+Beige Relaxed Jacket,Clothing,Jacket,Beige,36,Casual,Relaxed,Cotton,Unisex,All Season,3349,1724.5,124,False
+Green Relaxed Shorts,Clothing,Shorts,Green,XL,Sporty,Relaxed,Linen,Men,All Season,449,288.43,47,False
+Navy Slim Suit,Clothing,Suit,Navy,XS,Casual,Slim,Cotton,Unisex,Summer,6849,3902.67,5,False
+White Slim Suit,Clothing,Suit,White,36,Streetwear,Slim,Rayon,Unisex,Festive,4649,2343.79,130,False
+White Straight Jacket,Clothing,Jacket,White,XL,Ethnic,Straight,Denim,Women,All Season,1699,928.33,89,False
+Maroon Relaxed Jeans,Clothing,Jeans,Maroon,XXL,Sporty,Relaxed,Denim,Men,Summer,1349,861.85,81,False
+White Relaxed Shorts,Clothing,Shorts,White,M,Streetwear,Relaxed,Polyester,Unisex,Summer,449,229.83,88,False
+Maroon Relaxed T-Shirt,Clothing,T-Shirt,Maroon,L,Ethnic,Relaxed,Polyester,Unisex,Winter,649,329.9,79,False
+Brown Oversized Hoodie,Clothing,Hoodie,Brown,XXL,Streetwear,Oversized,Polyester,Unisex,Festive,1949,1357.19,65,False
+Red Slim Hoodie,Clothing,Hoodie,Red,30,Minimal,Slim,Rayon,Women,Winter,2449,1549.8,133,False
+Brown Regular Shorts,Clothing,Shorts,Brown,S,Casual,Regular,Cotton,Men,All Season,449,283.73,99,False
+Grey Straight Shirt,Clothing,Shirt,Grey,XXL,Formal,Straight,Fleece,Unisex,Summer,1099,591.79,71,False
+Navy Oversized Shirt,Clothing,Shirt,Navy,30,Ethnic,Oversized,Polyester,Men,Winter,699,416.07,123,False
+Black Relaxed Jacket,Clothing,Jacket,Black,S,Streetwear,Relaxed,Polyester,Women,Summer,3699,1877.15,137,False
+Green Relaxed Hoodie,Clothing,Hoodie,Green,34,Ethnic,Relaxed,Fleece,Men,Summer,1849,1133.42,84,True
+Maroon Straight Shirt,Clothing,Shirt,Maroon,XS,Ethnic,Straight,Linen,Unisex,Summer,1399,857.76,26,False
+Green Regular Shorts,Clothing,Shorts,Green,XS,Formal,Regular,Cotton,Men,Summer,649,371.36,87,False
+White Slim T-Shirt,Clothing,T-Shirt,White,36,Minimal,Slim,Denim,Women,Winter,499,285.07,38,False
+Maroon Straight Hoodie,Clothing,Hoodie,Maroon,M,Sporty,Straight,Linen,Unisex,Winter,1549,704.71,84,False
+Beige Straight Shorts,Clothing,Shorts,Beige,M,Sporty,Straight,Linen,Unisex,Summer,449,229.48,131,True
+Brown Slim Suit,Clothing,Suit,Brown,XL,Minimal,Slim,Linen,Unisex,Summer,7499,5126.82,112,True
+Red Relaxed Hoodie,Clothing,Hoodie,Red,XL,Formal,Relaxed,Fleece,Men,Summer,1799,1030.24,39,False
+Navy Slim Shirt,Clothing,Shirt,Navy,XS,Streetwear,Slim,Rayon,Unisex,Festive,749,489.67,89,True
+White Straight T-Shirt,Clothing,T-Shirt,White,32,Ethnic,Straight,Fleece,Men,Festive,749,506.54,77,False
+Beige Oversized Suit,Clothing,Suit,Beige,XS,Sporty,Oversized,Rayon,Women,Festive,8999,5234.33,149,False
+Beige Relaxed Shorts,Clothing,Shorts,Beige,L,Ethnic,Relaxed,Cotton,Men,All Season,399,200.36,42,False
+Maroon Slim Hoodie,Clothing,Hoodie,Maroon,L,Ethnic,Slim,Linen,Women,Festive,1049,601.82,113,True
+Brown Oversized T-Shirt,Clothing,T-Shirt,Brown,S,Minimal,Oversized,Rayon,Men,Summer,799,416.59,66,False
+Maroon Slim Hoodie,Clothing,Hoodie,Maroon,L,Sporty,Slim,Linen,Men,Festive,1949,1036.7,121,True
+Beige Regular Hoodie,Clothing,Hoodie,Beige,L,Ethnic,Regular,Linen,Men,All Season,1699,1044.38,126,False
+Maroon Slim Hoodie,Clothing,Hoodie,Maroon,32,Sporty,Slim,Fleece,Women,Summer,1199,722.05,107,False
+Brown Relaxed Shirt,Clothing,Shirt,Brown,XS,Minimal,Relaxed,Denim,Unisex,Summer,899,604.38,131,False
+White Slim Jacket,Clothing,Jacket,White,32,Sporty,Slim,Polyester,Unisex,Summer,2799,1858.41,51,False
+Maroon Oversized Jeans,Clothing,Jeans,Maroon,L,Minimal,Oversized,Fleece,Women,All Season,1649,826.66,61,True
+Red Slim T-Shirt,Clothing,T-Shirt,Red,34,Formal,Slim,Polyester,Men,Winter,799,455.55,48,False
+Blue Regular Suit,Clothing,Suit,Blue,36,Ethnic,Regular,Cotton,Unisex,Summer,3849,2172.93,126,False
+Red Regular T-Shirt,Clothing,T-Shirt,Red,XS,Casual,Regular,Rayon,Women,Winter,749,399.81,135,False
+Black Straight T-Shirt,Clothing,T-Shirt,Black,30,Ethnic,Straight,Denim,Women,Festive,699,487.36,41,False
+Red Regular Suit,Clothing,Suit,Red,XS,Streetwear,Regular,Cotton,Women,Festive,5349,3422.89,15,False
+Red Oversized Shirt,Clothing,Shirt,Red,XXL,Sporty,Oversized,Cotton,Women,All Season,1599,789.73,34,False
+White Oversized T-Shirt,Clothing,T-Shirt,White,L,Streetwear,Oversized,Rayon,Men,Summer,449,263.95,129,False
+Maroon Straight Suit,Clothing,Suit,Maroon,30,Sporty,Straight,Rayon,Women,All Season,9249,6330.49,55,False
+Grey Regular Shirt,Clothing,Shirt,Grey,M,Ethnic,Regular,Cotton,Men,Summer,1349,632.79,22,False
+Brown Relaxed Shirt,Clothing,Shirt,Brown,30,Minimal,Relaxed,Fleece,Unisex,Festive,999,516.83,23,True
+Black Relaxed Shirt,Clothing,Shirt,Black,XXL,Casual,Relaxed,Cotton,Men,Festive,1149,735.91,72,False
+Grey Oversized T-Shirt,Clothing,T-Shirt,Grey,M,Streetwear,Oversized,Rayon,Unisex,Festive,849,559.27,126,False
+Grey Straight Jeans,Clothing,Jeans,Grey,XL,Ethnic,Straight,Polyester,Unisex,All Season,1449,788.56,4,False
+Green Relaxed Shirt,Clothing,Shirt,Green,XL,Casual,Relaxed,Linen,Men,Winter,699,335.89,92,False
+Navy Oversized T-Shirt,Clothing,T-Shirt,Navy,36,Casual,Oversized,Fleece,Men,Summer,949,526.25,134,False
+White Straight Jacket,Clothing,Jacket,White,XS,Casual,Straight,Polyester,Men,All Season,3099,1954.47,9,False
+Navy Straight Hoodie,Clothing,Hoodie,Navy,XS,Formal,Straight,Cotton,Men,All Season,1149,739.48,83,False
+Beige Regular Shorts,Clothing,Shorts,Beige,XXL,Sporty,Regular,Polyester,Women,All Season,499,243.64,136,False
+Maroon Oversized Shorts,Clothing,Shorts,Maroon,XS,Streetwear,Oversized,Cotton,Unisex,Winter,699,395.03,131,False
+Navy Straight Suit,Clothing,Suit,Navy,XS,Ethnic,Straight,Polyester,Men,Festive,6649,4512.02,45,False
+Beige Slim Shorts,Clothing,Shorts,Beige,34,Formal,Slim,Linen,Women,Festive,549,380.75,41,True
+Maroon Relaxed Jeans,Clothing,Jeans,Maroon,36,Ethnic,Relaxed,Linen,Women,Festive,1599,968.41,81,False
+Navy Regular Jacket,Clothing,Jacket,Navy,S,Sporty,Regular,Fleece,Men,All Season,3149,2076.49,107,True
+Blue Straight Shirt,Clothing,Shirt,Blue,M,Streetwear,Straight,Linen,Men,Winter,899,420.93,10,True
+Maroon Slim Suit,Clothing,Suit,Maroon,32,Formal,Slim,Linen,Unisex,Festive,8249,3991.87,67,False
+Black Oversized Hoodie,Clothing,Hoodie,Black,XXL,Ethnic,Oversized,Rayon,Women,All Season,2449,1355.59,35,False
+Grey Oversized Jacket,Clothing,Jacket,Grey,XXL,Casual,Oversized,Linen,Men,Winter,2249,1118.53,95,False
+Black Regular Jeans,Clothing,Jeans,Black,34,Casual,Regular,Polyester,Women,Winter,2249,1344.44,88,False
+Navy Straight Jeans,Clothing,Jeans,Navy,S,Sporty,Straight,Cotton,Women,Summer,1149,795.63,147,False
+Black Regular Jacket,Clothing,Jacket,Black,L,Sporty,Regular,Rayon,Women,Winter,1999,1304.06,53,False
+Maroon Straight T-Shirt,Clothing,T-Shirt,Maroon,34,Ethnic,Straight,Cotton,Men,Summer,949,432.3,2,False
+Navy Straight Jacket,Clothing,Jacket,Navy,M,Formal,Straight,Cotton,Women,Festive,1699,1085.83,87,False
+Red Straight Shorts,Clothing,Shorts,Red,XL,Ethnic,Straight,Fleece,Women,Winter,599,410.17,7,False
+Grey Slim Hoodie,Clothing,Hoodie,Grey,30,Formal,Slim,Linen,Women,Festive,1449,693.64,9,False
+Red Straight Hoodie,Clothing,Hoodie,Red,30,Streetwear,Straight,Linen,Men,Winter,1099,705.0,140,False
+Brown Relaxed Hoodie,Clothing,Hoodie,Brown,XL,Minimal,Relaxed,Denim,Unisex,All Season,1849,1082.61,118,False
+Black Relaxed Suit,Clothing,Suit,Black,XXL,Formal,Relaxed,Rayon,Unisex,All Season,7849,4777.48,141,False
+Grey Relaxed Jacket,Clothing,Jacket,Grey,XS,Casual,Relaxed,Fleece,Unisex,Summer,1649,1122.57,42,False
+Black Regular Jacket,Clothing,Jacket,Black,30,Casual,Regular,Linen,Women,Festive,1899,1276.23,125,False
+White Oversized Jacket,Clothing,Jacket,White,S,Minimal,Oversized,Rayon,Women,Summer,1949,1200.23,10,False
+Black Slim Shorts,Clothing,Shorts,Black,S,Casual,Slim,Fleece,Unisex,Festive,549,371.34,48,False
+Beige Straight Shorts,Clothing,Shorts,Beige,36,Ethnic,Straight,Denim,Men,Winter,799,506.59,123,False
+White Relaxed Jeans,Clothing,Jeans,White,XXL,Formal,Relaxed,Rayon,Men,Summer,2149,1160.52,129,False
+Grey Slim Suit,Clothing,Suit,Grey,30,Formal,Slim,Polyester,Unisex,Summer,5149,2712.08,40,False
+Maroon Straight Hoodie,Clothing,Hoodie,Maroon,30,Casual,Straight,Polyester,Men,Summer,2199,1306.15,83,False
+Brown Straight Shirt,Clothing,Shirt,Brown,L,Ethnic,Straight,Polyester,Women,Winter,1399,966.91,133,False
+Red Relaxed T-Shirt,Clothing,T-Shirt,Red,36,Minimal,Relaxed,Polyester,Men,All Season,499,307.63,1,False
+Maroon Relaxed Shirt,Clothing,Shirt,Maroon,32,Ethnic,Relaxed,Fleece,Men,Summer,1599,871.86,115,False
+Red Oversized Jeans,Clothing,Jeans,Red,32,Streetwear,Oversized,Cotton,Men,Summer,2049,1145.35,100,False
+Red Straight T-Shirt,Clothing,T-Shirt,Red,XS,Ethnic,Straight,Polyester,Unisex,Festive,549,372.61,99,True
+Black Regular Jeans,Clothing,Jeans,Black,30,Sporty,Regular,Cotton,Women,Winter,1399,738.02,97,False
+Red Oversized Jacket,Clothing,Jacket,Red,30,Ethnic,Oversized,Cotton,Women,Festive,3099,1485.66,30,True
+Black Regular Jacket,Clothing,Jacket,Black,32,Minimal,Regular,Cotton,Unisex,All Season,3649,2251.73,82,False
+Black Regular Jacket,Clothing,Jacket,Black,XS,Minimal,Regular,Linen,Men,All Season,2699,1335.17,29,True
+Navy Regular Shorts,Clothing,Shorts,Navy,XS,Formal,Regular,Polyester,Men,Winter,449,300.66,114,False
+Maroon Relaxed Jacket,Clothing,Jacket,Maroon,34,Ethnic,Relaxed,Polyester,Men,All Season,2249,1335.63,26,False
+Green Relaxed Shirt,Clothing,Shirt,Green,S,Ethnic,Relaxed,Linen,Women,Festive,1199,657.75,116,False
+Red Regular Shorts,Clothing,Shorts,Red,M,Sporty,Regular,Rayon,Unisex,Winter,599,408.6,96,False
+Grey Slim T-Shirt,Clothing,T-Shirt,Grey,30,Formal,Slim,Linen,Men,Festive,749,391.29,109,False
+Navy Slim Jacket,Clothing,Jacket,Navy,XXL,Sporty,Slim,Linen,Unisex,Summer,3049,1586.56,72,False
+Green Slim Shorts,Clothing,Shorts,Green,36,Ethnic,Slim,Rayon,Men,All Season,799,453.75,86,False
+Red Relaxed Shorts,Clothing,Shorts,Red,L,Ethnic,Relaxed,Fleece,Women,Winter,849,458.15,46,True
+Maroon Straight Suit,Clothing,Suit,Maroon,M,Streetwear,Straight,Cotton,Men,Festive,5699,3077.83,138,False
+Blue Slim Shirt,Clothing,Shirt,Blue,XL,Ethnic,Slim,Fleece,Men,All Season,1599,1015.15,16,False
+Red Regular T-Shirt,Clothing,T-Shirt,Red,34,Sporty,Regular,Rayon,Women,Festive,449,306.54,121,False
+Green Oversized Jacket,Clothing,Jacket,Green,M,Ethnic,Oversized,Fleece,Unisex,All Season,2499,1532.75,76,False
+Black Straight Jacket,Clothing,Jacket,Black,XXL,Formal,Straight,Denim,Men,Winter,3049,1809.28,28,False
+Beige Regular Shirt,Clothing,Shirt,Beige,34,Streetwear,Regular,Denim,Unisex,Summer,799,472.27,19,True
+Brown Slim Shorts,Clothing,Shorts,Brown,S,Ethnic,Slim,Linen,Unisex,Festive,699,448.12,4,False
+Grey Relaxed Shorts,Clothing,Shorts,Grey,XL,Sporty,Relaxed,Cotton,Unisex,All Season,749,342.39,38,False
+Maroon Relaxed Jeans,Clothing,Jeans,Maroon,S,Formal,Relaxed,Rayon,Women,Festive,2049,1239.46,40,True
+Brown Oversized Jeans,Clothing,Jeans,Brown,32,Sporty,Oversized,Polyester,Men,Winter,1449,951.72,88,True
+White Relaxed Shirt,Clothing,Shirt,White,32,Sporty,Relaxed,Denim,Women,All Season,1149,629.72,53,False
+Beige Oversized Shirt,Clothing,Shirt,Beige,30,Ethnic,Oversized,Polyester,Unisex,Summer,1649,744.23,128,True
+Black Relaxed Hoodie,Clothing,Hoodie,Black,30,Casual,Relaxed,Denim,Men,Festive,2149,1049.42,53,True
+Brown Straight T-Shirt,Clothing,T-Shirt,Brown,30,Sporty,Straight,Denim,Men,Winter,399,250.75,125,False
+Red Slim Jeans,Clothing,Jeans,Red,XXL,Casual,Slim,Fleece,Women,All Season,2399,1643.39,27,False
+Beige Regular Jeans,Clothing,Jeans,Beige,XL,Ethnic,Regular,Cotton,Unisex,Festive,1349,758.65,37,False
+Grey Relaxed Jeans,Clothing,Jeans,Grey,XXL,Sporty,Relaxed,Cotton,Unisex,Festive,1899,887.88,79,False
+White Straight Suit,Clothing,Suit,White,30,Sporty,Straight,Cotton,Men,All Season,7599,4640.86,51,False
+Navy Slim Jacket,Clothing,Jacket,Navy,34,Ethnic,Slim,Fleece,Women,Summer,3699,2159.73,1,False
+Brown Straight Suit,Clothing,Suit,Brown,32,Minimal,Straight,Polyester,Women,Festive,4399,2443.14,48,False
+Green Slim Suit,Clothing,Suit,Green,XXL,Casual,Slim,Linen,Women,All Season,5149,3053.35,125,False
+Grey Relaxed Suit,Clothing,Suit,Grey,30,Formal,Relaxed,Denim,Men,Festive,7699,4431.43,138,False
+Red Oversized Shirt,Clothing,Shirt,Red,36,Formal,Oversized,Cotton,Unisex,Festive,1599,726.68,116,False
+Black Relaxed Jeans,Clothing,Jeans,Black,XXL,Sporty,Relaxed,Cotton,Women,All Season,1649,894.33,136,False
+Red Relaxed T-Shirt,Clothing,T-Shirt,Red,34,Minimal,Relaxed,Denim,Women,Summer,699,341.03,92,False
+Green Regular Jacket,Clothing,Jacket,Green,XS,Formal,Regular,Denim,Women,Summer,3399,1602.81,45,False
+White Straight T-Shirt,Clothing,T-Shirt,White,34,Minimal,Straight,Denim,Men,Summer,599,355.53,67,False
+Green Slim Shirt,Clothing,Shirt,Green,32,Sporty,Slim,Cotton,Unisex,Summer,749,461.43,42,False
+White Slim Shorts,Clothing,Shorts,White,L,Ethnic,Slim,Fleece,Women,Summer,499,289.06,108,False
+Blue Slim Suit,Clothing,Suit,Blue,XL,Casual,Slim,Denim,Women,Festive,4199,1917.7,126,False
+Beige Regular T-Shirt,Clothing,T-Shirt,Beige,M,Casual,Regular,Cotton,Men,Festive,849,497.0,98,False
+White Oversized Shirt,Clothing,Shirt,White,36,Casual,Oversized,Cotton,Unisex,All Season,799,405.06,2,False
+Beige Slim Jeans,Clothing,Jeans,Beige,M,Streetwear,Slim,Denim,Men,Summer,2149,1472.95,82,False
+Black Relaxed T-Shirt,Clothing,T-Shirt,Black,34,Casual,Relaxed,Rayon,Unisex,All Season,399,270.77,56,False
+Brown Relaxed Shorts,Clothing,Shorts,Brown,36,Casual,Relaxed,Polyester,Women,Festive,949,644.64,0,False
+Red Regular Jacket,Clothing,Jacket,Red,M,Sporty,Regular,Polyester,Unisex,Summer,2299,1066.91,95,False
+Maroon Regular Hoodie,Clothing,Hoodie,Maroon,M,Minimal,Regular,Fleece,Men,Summer,2399,1160.87,49,True
+Green Relaxed T-Shirt,Clothing,T-Shirt,Green,M,Minimal,Relaxed,Fleece,Men,Festive,799,361.02,38,False
+Green Relaxed Jeans,Clothing,Jeans,Green,32,Minimal,Relaxed,Polyester,Women,All Season,2099,1132.86,1,False
+Black Straight Jacket,Clothing,Jacket,Black,34,Sporty,Straight,Cotton,Unisex,Festive,3799,2475.7,24,False
+Navy Oversized Jeans,Clothing,Jeans,Navy,XS,Casual,Oversized,Rayon,Women,Winter,1099,625.18,53,True
+Black Regular Jeans,Clothing,Jeans,Black,32,Minimal,Regular,Linen,Men,Summer,1449,652.17,96,False
+Red Relaxed Jacket,Clothing,Jacket,Red,30,Minimal,Relaxed,Rayon,Women,Summer,3949,2408.41,65,True
+Navy Relaxed Jeans,Clothing,Jeans,Navy,30,Streetwear,Relaxed,Denim,Women,All Season,2449,1321.79,51,False
+Blue Oversized Shirt,Clothing,Shirt,Blue,30,Minimal,Oversized,Rayon,Women,Summer,1249,726.19,88,False
+Maroon Slim Shirt,Clothing,Shirt,Maroon,S,Sporty,Slim,Rayon,Men,All Season,799,485.78,89,False
+Red Relaxed Shorts,Clothing,Shorts,Red,XXL,Formal,Relaxed,Denim,Women,Winter,949,643.78,78,False
+Red Straight Hoodie,Clothing,Hoodie,Red,32,Ethnic,Straight,Rayon,Women,Summer,2149,1378.81,108,True
+Red Slim Suit,Clothing,Suit,Red,XL,Streetwear,Slim,Denim,Unisex,Summer,3549,1612.99,68,False
+Blue Slim T-Shirt,Clothing,T-Shirt,Blue,XS,Formal,Slim,Denim,Men,All Season,799,434.62,42,True
+Navy Slim Hoodie,Clothing,Hoodie,Navy,S,Minimal,Slim,Denim,Women,All Season,1849,1123.87,20,False
+Red Slim Jacket,Clothing,Jacket,Red,XS,Ethnic,Slim,Linen,Men,Summer,3099,1491.71,101,False
+Blue Straight Hoodie,Clothing,Hoodie,Blue,XXL,Minimal,Straight,Linen,Men,All Season,2199,1145.56,32,False
+Green Regular Jacket,Clothing,Jacket,Green,32,Formal,Regular,Linen,Women,Winter,3549,1648.13,5,False
+Navy Relaxed Jacket,Clothing,Jacket,Navy,XL,Sporty,Relaxed,Denim,Men,Festive,3249,1688.58,41,False
+Green Straight Suit,Clothing,Suit,Green,L,Sporty,Straight,Linen,Women,Summer,5849,3541.54,58,False
+Grey Regular Jeans,Clothing,Jeans,Grey,30,Formal,Regular,Polyester,Unisex,Winter,1649,904.08,146,True
+Blue Relaxed Hoodie,Clothing,Hoodie,Blue,34,Formal,Relaxed,Polyester,Women,Winter,2149,1115.37,91,False
+Brown Oversized Shirt,Clothing,Shirt,Brown,30,Streetwear,Oversized,Rayon,Unisex,Summer,1699,1128.54,52,False
+Maroon Relaxed Shirt,Clothing,Shirt,Maroon,L,Sporty,Relaxed,Polyester,Unisex,Summer,1099,704.07,141,True
+Beige Oversized Jeans,Clothing,Jeans,Beige,L,Sporty,Oversized,Cotton,Men,Summer,2249,1130.81,114,False
+Black Straight Shorts,Clothing,Shorts,Black,34,Ethnic,Straight,Linen,Women,Winter,899,560.23,88,False
+Maroon Relaxed T-Shirt,Clothing,T-Shirt,Maroon,M,Minimal,Relaxed,Polyester,Unisex,Winter,949,528.98,121,False
+Brown Regular T-Shirt,Clothing,T-Shirt,Brown,XXL,Minimal,Regular,Polyester,Men,Summer,649,299.91,40,False
+Red Relaxed Suit,Clothing,Suit,Red,L,Formal,Relaxed,Fleece,Men,Festive,9949,5483.04,7,False
+Navy Straight Hoodie,Clothing,Hoodie,Navy,34,Sporty,Straight,Fleece,Unisex,Winter,1149,730.41,98,False
+Brown Regular Suit,Clothing,Suit,Brown,L,Streetwear,Regular,Fleece,Women,All Season,7149,3717.84,85,False
+Navy Regular Jeans,Clothing,Jeans,Navy,32,Formal,Regular,Linen,Unisex,Summer,1949,1223.87,116,False
+Green Relaxed T-Shirt,Clothing,T-Shirt,Green,S,Casual,Relaxed,Cotton,Men,Winter,749,357.51,81,False
+Red Oversized Shirt,Clothing,Shirt,Red,XXL,Sporty,Oversized,Polyester,Unisex,Summer,1599,925.77,22,False
+Beige Oversized Hoodie,Clothing,Hoodie,Beige,XL,Casual,Oversized,Denim,Men,Winter,1449,924.63,27,False
+White Slim T-Shirt,Clothing,T-Shirt,White,36,Casual,Slim,Denim,Unisex,Winter,749,395.22,35,False
+Navy Regular Shorts,Clothing,Shorts,Navy,M,Streetwear,Regular,Linen,Men,Festive,849,457.89,73,False
+White Straight Jeans,Clothing,Jeans,White,34,Minimal,Straight,Denim,Women,All Season,1949,1271.57,52,False
+White Relaxed Jeans,Clothing,Jeans,White,36,Sporty,Relaxed,Rayon,Unisex,Winter,1349,903.0,69,False
+Blue Oversized Jeans,Clothing,Jeans,Blue,S,Casual,Oversized,Denim,Unisex,Festive,1549,976.89,129,True
+Black Oversized Suit,Clothing,Suit,Black,M,Sporty,Oversized,Rayon,Women,Winter,7149,4233.84,83,True
+Blue Regular Jacket,Clothing,Jacket,Blue,M,Ethnic,Regular,Polyester,Men,Summer,2599,1313.31,115,True
+Navy Oversized Hoodie,Clothing,Hoodie,Navy,XL,Casual,Oversized,Rayon,Men,Festive,1349,668.59,98,False
+Navy Slim Hoodie,Clothing,Hoodie,Navy,34,Formal,Slim,Cotton,Unisex,Festive,1649,960.43,52,True
+Brown Oversized Suit,Clothing,Suit,Brown,XXL,Minimal,Oversized,Fleece,Unisex,Festive,8549,5895.24,22,False
+Red Slim Shorts,Clothing,Shorts,Red,M,Casual,Slim,Denim,Women,All Season,599,328.04,30,False
+Green Relaxed Shorts,Clothing,Shorts,Green,XS,Minimal,Relaxed,Fleece,Women,Summer,449,291.52,1,False
+Black Relaxed Shorts,Clothing,Shorts,Black,XS,Ethnic,Relaxed,Linen,Unisex,All Season,599,338.44,139,False
+Red Relaxed Suit,Clothing,Suit,Red,30,Casual,Relaxed,Cotton,Men,Summer,3549,2302.14,43,False
+Red Regular Suit,Clothing,Suit,Red,XL,Streetwear,Regular,Rayon,Women,Summer,9649,5183.83,51,False
+Green Oversized Jacket,Clothing,Jacket,Green,30,Ethnic,Oversized,Linen,Women,All Season,2449,1425.73,114,True
+Red Oversized Hoodie,Clothing,Hoodie,Red,XS,Casual,Oversized,Denim,Women,All Season,2199,1286.78,81,False
+Navy Relaxed T-Shirt,Clothing,T-Shirt,Navy,34,Minimal,Relaxed,Cotton,Unisex,Winter,899,520.95,49,False
+Navy Oversized Hoodie,Clothing,Hoodie,Navy,XXL,Casual,Oversized,Rayon,Unisex,All Season,1249,704.44,25,False
+White Slim Jeans,Clothing,Jeans,White,XS,Casual,Slim,Linen,Men,Summer,1449,892.44,90,True
+Brown Straight T-Shirt,Clothing,T-Shirt,Brown,30,Formal,Straight,Linen,Women,Winter,749,362.47,29,False
+Navy Regular Shirt,Clothing,Shirt,Navy,XXL,Minimal,Regular,Fleece,Unisex,Summer,999,570.99,39,False
+Maroon Relaxed Jeans,Clothing,Jeans,Maroon,XS,Casual,Relaxed,Polyester,Men,All Season,2449,1154.36,3,False
+Blue Oversized Jacket,Clothing,Jacket,Blue,XXL,Streetwear,Oversized,Linen,Unisex,Festive,3949,2284.49,99,False
+Beige Straight Suit,Clothing,Suit,Beige,34,Streetwear,Straight,Fleece,Women,Festive,3899,2272.79,88,False
+Grey Straight Shorts,Clothing,Shorts,Grey,XS,Formal,Straight,Fleece,Unisex,Summer,699,436.45,5,False
+Green Straight Jacket,Clothing,Jacket,Green,32,Casual,Straight,Denim,Men,Festive,2049,1345.73,92,False
+Blue Straight Hoodie,Clothing,Hoodie,Blue,L,Ethnic,Straight,Denim,Unisex,Winter,1399,820.4,138,True
+Beige Slim Hoodie,Clothing,Hoodie,Beige,XXL,Ethnic,Slim,Denim,Women,Festive,1299,895.64,98,False
+Grey Straight Jeans,Clothing,Jeans,Grey,L,Formal,Straight,Cotton,Women,Festive,1349,851.32,78,False
+Black Oversized Suit,Clothing,Suit,Black,30,Formal,Oversized,Linen,Unisex,All Season,4749,2789.8,147,False
+Grey Relaxed Shirt,Clothing,Shirt,Grey,L,Streetwear,Relaxed,Polyester,Women,Winter,1149,792.67,28,True
+Blue Straight Jacket,Clothing,Jacket,Blue,XS,Sporty,Straight,Cotton,Men,Winter,3399,1809.37,132,False
+Blue Relaxed Shorts,Clothing,Shorts,Blue,XL,Streetwear,Relaxed,Rayon,Unisex,Winter,499,298.29,63,True
+Beige Oversized Jacket,Clothing,Jacket,Beige,32,Streetwear,Oversized,Denim,Unisex,Summer,2199,1254.96,52,False
+Beige Regular Shorts,Clothing,Shorts,Beige,36,Ethnic,Regular,Fleece,Men,All Season,449,236.61,92,False
+Beige Regular Suit,Clothing,Suit,Beige,XL,Casual,Regular,Rayon,Women,All Season,3749,1925.55,32,True
+Beige Slim Shorts,Clothing,Shorts,Beige,34,Ethnic,Slim,Denim,Men,Festive,749,401.34,95,False
+Blue Straight Shirt,Clothing,Shirt,Blue,L,Minimal,Straight,Polyester,Unisex,Summer,1449,1000.82,50,False
+Black Oversized Suit,Clothing,Suit,Black,XXL,Streetwear,Oversized,Denim,Women,All Season,8549,4386.42,0,False
+Red Relaxed Jeans,Clothing,Jeans,Red,M,Sporty,Relaxed,Polyester,Women,Festive,2199,1171.25,7,False
+Blue Regular Shirt,Clothing,Shirt,Blue,32,Casual,Regular,Denim,Unisex,Winter,1649,1063.05,74,False
+Red Regular Jacket,Clothing,Jacket,Red,36,Casual,Regular,Denim,Unisex,Summer,1799,839.86,56,False
+Grey Regular Hoodie,Clothing,Hoodie,Grey,34,Streetwear,Regular,Rayon,Unisex,Winter,1049,689.23,132,False
+Beige Regular Shirt,Clothing,Shirt,Beige,L,Formal,Regular,Denim,Women,Summer,1449,888.3,111,False
+Brown Oversized Jeans,Clothing,Jeans,Brown,30,Minimal,Oversized,Denim,Men,All Season,1599,732.45,134,False
+Brown Relaxed Jeans,Clothing,Jeans,Brown,S,Casual,Relaxed,Cotton,Men,Winter,2249,1406.25,13,True
+Navy Slim Jeans,Clothing,Jeans,Navy,S,Ethnic,Slim,Cotton,Men,Winter,2149,1158.38,95,False
+Grey Relaxed T-Shirt,Clothing,T-Shirt,Grey,36,Casual,Relaxed,Linen,Unisex,Summer,599,318.92,74,False
+Grey Oversized Hoodie,Clothing,Hoodie,Grey,32,Casual,Oversized,Cotton,Unisex,All Season,1199,626.22,118,True
+Red Oversized Shorts,Clothing,Shorts,Red,L,Casual,Oversized,Rayon,Women,Festive,649,357.06,72,False
+Blue Oversized Suit,Clothing,Suit,Blue,XS,Minimal,Oversized,Fleece,Men,All Season,6149,4007.84,27,False
+White Straight Jacket,Clothing,Jacket,White,XS,Minimal,Straight,Rayon,Men,Summer,2299,1453.15,50,False
+White Straight Suit,Clothing,Suit,White,XXL,Formal,Straight,Denim,Men,Festive,4049,2578.85,65,False
+Black Straight Jeans,Clothing,Jeans,Black,S,Minimal,Straight,Cotton,Men,Winter,2349,1188.64,99,True
+Beige Relaxed T-Shirt,Clothing,T-Shirt,Beige,L,Ethnic,Relaxed,Fleece,Unisex,Summer,699,324.01,87,False
+Navy Slim Jacket,Clothing,Jacket,Navy,30,Minimal,Slim,Denim,Men,Summer,3899,1763.05,112,False
+Red Slim T-Shirt,Clothing,T-Shirt,Red,XXL,Casual,Slim,Cotton,Unisex,Winter,399,180.99,147,False
+Beige Relaxed Shirt,Clothing,Shirt,Beige,XS,Ethnic,Relaxed,Cotton,Men,Summer,849,565.14,15,False
+Blue Straight Jacket,Clothing,Jacket,Blue,XS,Streetwear,Straight,Linen,Men,Summer,2249,1086.15,98,False
+White Oversized Jacket,Clothing,Jacket,White,34,Casual,Oversized,Rayon,Unisex,Winter,2149,1391.38,71,False
+Black Oversized Shirt,Clothing,Shirt,Black,XL,Sporty,Oversized,Denim,Women,All Season,1049,507.91,149,False
+Green Straight T-Shirt,Clothing,T-Shirt,Green,L,Minimal,Straight,Denim,Unisex,Festive,749,396.67,36,False
+Red Slim Jeans,Clothing,Jeans,Red,S,Sporty,Slim,Polyester,Unisex,All Season,1149,668.06,113,True
+Blue Oversized T-Shirt,Clothing,T-Shirt,Blue,XL,Sporty,Oversized,Rayon,Unisex,Winter,599,389.15,40,False
+Navy Relaxed Suit,Clothing,Suit,Navy,XXL,Streetwear,Relaxed,Cotton,Women,Festive,7849,5077.45,23,False
+Blue Relaxed Hoodie,Clothing,Hoodie,Blue,XS,Streetwear,Relaxed,Polyester,Women,All Season,1249,588.34,80,False
+Beige Slim Shirt,Clothing,Shirt,Beige,S,Streetwear,Slim,Fleece,Men,Winter,899,481.57,95,False
+Green Oversized Jacket,Clothing,Jacket,Green,M,Ethnic,Oversized,Linen,Unisex,All Season,1599,952.28,103,False
+Beige Relaxed Suit,Clothing,Suit,Beige,XXL,Minimal,Relaxed,Linen,Men,Summer,9349,4789.1,13,False
+Brown Regular Jacket,Clothing,Jacket,Brown,XS,Formal,Regular,Linen,Women,Winter,1849,961.53,14,False
+Navy Relaxed Jeans,Clothing,Jeans,Navy,34,Ethnic,Relaxed,Rayon,Women,Summer,1649,1018.55,84,False
+Grey Slim Shirt,Clothing,Shirt,Grey,36,Formal,Slim,Polyester,Unisex,Festive,749,499.23,82,True
+White Slim Hoodie,Clothing,Hoodie,White,XS,Streetwear,Slim,Rayon,Women,All Season,1899,857.72,8,False
+Beige Oversized Shirt,Clothing,Shirt,Beige,M,Ethnic,Oversized,Denim,Women,All Season,1599,751.44,49,False
+White Regular Jeans,Clothing,Jeans,White,30,Ethnic,Regular,Polyester,Unisex,Summer,2349,1370.17,150,False
+Navy Oversized Shirt,Clothing,Shirt,Navy,30,Sporty,Oversized,Cotton,Unisex,Festive,1099,511.2,42,False
+Grey Regular Jacket,Clothing,Jacket,Grey,L,Streetwear,Regular,Denim,Unisex,Winter,1749,1092.57,124,False
+Grey Straight Jacket,Clothing,Jacket,Grey,S,Minimal,Straight,Fleece,Unisex,Winter,3349,2123.05,149,False
+Grey Slim Shirt,Clothing,Shirt,Grey,S,Ethnic,Slim,Linen,Men,Summer,1599,1109.96,96,True
+Beige Straight Hoodie,Clothing,Hoodie,Beige,M,Minimal,Straight,Linen,Women,Summer,999,645.11,38,True
+Navy Relaxed Hoodie,Clothing,Hoodie,Navy,M,Streetwear,Relaxed,Rayon,Unisex,All Season,1099,567.36,36,True
+Navy Relaxed Suit,Clothing,Suit,Navy,XL,Streetwear,Relaxed,Linen,Women,All Season,4199,2679.14,130,False
+White Relaxed Jeans,Clothing,Jeans,White,M,Streetwear,Relaxed,Polyester,Unisex,Festive,1599,1039.08,45,False
+Navy Straight Hoodie,Clothing,Hoodie,Navy,36,Streetwear,Straight,Polyester,Women,Winter,1699,922.7,24,False
+Maroon Straight T-Shirt,Clothing,T-Shirt,Maroon,32,Streetwear,Straight,Cotton,Women,Summer,549,370.13,117,False
+Blue Oversized Hoodie,Clothing,Hoodie,Blue,34,Formal,Oversized,Denim,Unisex,All Season,999,639.89,111,False
+Blue Regular Hoodie,Clothing,Hoodie,Blue,36,Minimal,Regular,Linen,Women,Festive,2399,1377.86,132,False
+Red Slim Shorts,Clothing,Shorts,Red,M,Streetwear,Slim,Polyester,Women,All Season,649,372.47,37,False
+Navy Oversized Jacket,Clothing,Jacket,Navy,XXL,Minimal,Oversized,Linen,Women,Festive,3399,2064.3,23,True
+Brown Slim Shirt,Clothing,Shirt,Brown,S,Minimal,Slim,Rayon,Women,Festive,1599,835.81,83,True
+Navy Straight Shorts,Clothing,Shorts,Navy,S,Streetwear,Straight,Rayon,Unisex,Winter,599,387.11,15,False
+Maroon Oversized Hoodie,Clothing,Hoodie,Maroon,XL,Formal,Oversized,Fleece,Men,Festive,1099,495.64,23,False
+Green Oversized Hoodie,Clothing,Hoodie,Green,36,Streetwear,Oversized,Linen,Women,Summer,1149,738.44,44,False
+Navy Slim Jeans,Clothing,Jeans,Navy,32,Formal,Slim,Cotton,Men,Winter,1699,1038.68,48,False
+Black Regular Shorts,Clothing,Shorts,Black,XL,Casual,Regular,Polyester,Men,Festive,949,434.83,63,True
+Green Straight Jeans,Clothing,Jeans,Green,XL,Formal,Straight,Cotton,Men,All Season,2399,1154.93,77,False
+Brown Relaxed Jeans,Clothing,Jeans,Brown,L,Casual,Relaxed,Fleece,Men,Festive,1149,634.32,116,False
+Green Relaxed T-Shirt,Clothing,T-Shirt,Green,XXL,Formal,Relaxed,Cotton,Unisex,All Season,899,577.25,46,False
+Green Straight Suit,Clothing,Suit,Green,32,Minimal,Straight,Rayon,Men,Festive,8849,5434.59,17,False
+Beige Oversized Suit,Clothing,Suit,Beige,XL,Sporty,Oversized,Linen,Men,Festive,9699,5824.44,57,False
+Navy Slim Shirt,Clothing,Shirt,Navy,34,Casual,Slim,Denim,Unisex,All Season,1449,902.57,93,False
+Brown Slim Hoodie,Clothing,Hoodie,Brown,30,Casual,Slim,Linen,Men,Festive,1499,911.96,85,False
+Green Oversized T-Shirt,Clothing,T-Shirt,Green,36,Casual,Oversized,Linen,Men,Summer,699,436.32,126,False
+White Slim Shorts,Clothing,Shorts,White,XL,Sporty,Slim,Cotton,Unisex,Summer,849,416.88,90,False
+Brown Oversized Jacket,Clothing,Jacket,Brown,XL,Casual,Oversized,Polyester,Unisex,Winter,2299,1236.29,70,False
+Grey Oversized Suit,Clothing,Suit,Grey,32,Formal,Oversized,Fleece,Unisex,Summer,3549,2425.1,70,False
+Blue Regular Jacket,Clothing,Jacket,Blue,L,Sporty,Regular,Rayon,Men,Winter,3299,2133.94,88,False
+Red Straight Suit,Clothing,Suit,Red,30,Casual,Straight,Rayon,Unisex,Summer,9349,6248.55,17,False
+White Oversized Shirt,Clothing,Shirt,White,XXL,Minimal,Oversized,Cotton,Men,Festive,1349,699.53,104,True
+Maroon Oversized Jacket,Clothing,Jacket,Maroon,L,Sporty,Oversized,Rayon,Women,Winter,1799,1048.91,121,True
+Blue Oversized Hoodie,Clothing,Hoodie,Blue,L,Streetwear,Oversized,Polyester,Women,Summer,1399,758.25,118,False
+Navy Straight Shirt,Clothing,Shirt,Navy,34,Streetwear,Straight,Linen,Unisex,All Season,949,464.56,89,False
+Blue Relaxed Jacket,Clothing,Jacket,Blue,XL,Casual,Relaxed,Polyester,Men,Summer,2549,1663.96,15,False
+Red Straight T-Shirt,Clothing,T-Shirt,Red,XXL,Sporty,Straight,Cotton,Unisex,Summer,799,430.16,26,False
+Brown Regular Hoodie,Clothing,Hoodie,Brown,32,Minimal,Regular,Rayon,Men,Winter,2099,1328.09,129,False
+Grey Straight Jacket,Clothing,Jacket,Grey,30,Formal,Straight,Denim,Women,Winter,1799,858.08,69,False
+White Relaxed Shorts,Clothing,Shorts,White,M,Ethnic,Relaxed,Fleece,Men,Winter,549,343.72,133,False
+Red Regular Jeans,Clothing,Jeans,Red,XXL,Minimal,Regular,Linen,Women,All Season,2199,1504.84,69,False
+Brown Oversized Shirt,Clothing,Shirt,Brown,XXL,Ethnic,Oversized,Denim,Men,Festive,1299,630.64,31,False
+Blue Regular Jacket,Clothing,Jacket,Blue,S,Ethnic,Regular,Cotton,Women,Winter,2399,1598.97,86,True
+Grey Straight Jeans,Clothing,Jeans,Grey,30,Formal,Straight,Linen,Men,Festive,1399,898.7,45,False
+Blue Straight Shorts,Clothing,Shorts,Blue,36,Sporty,Straight,Rayon,Unisex,All Season,849,466.98,95,True
+Blue Straight Jeans,Clothing,Jeans,Blue,M,Formal,Straight,Cotton,Unisex,Summer,2249,1124.34,85,False
+Blue Slim Suit,Clothing,Suit,Blue,XS,Casual,Slim,Fleece,Women,All Season,3049,2071.67,126,False
+Brown Oversized T-Shirt,Clothing,T-Shirt,Brown,L,Minimal,Oversized,Fleece,Women,Winter,399,267.0,65,False
+Beige Regular T-Shirt,Clothing,T-Shirt,Beige,36,Streetwear,Regular,Denim,Women,Summer,699,381.5,144,False
+Red Straight Hoodie,Clothing,Hoodie,Red,34,Casual,Straight,Fleece,Unisex,All Season,1299,655.97,125,True
+Blue Relaxed Hoodie,Clothing,Hoodie,Blue,34,Ethnic,Relaxed,Denim,Men,Winter,2349,1499.96,144,True
+Black Relaxed Suit,Clothing,Suit,Black,S,Sporty,Relaxed,Linen,Unisex,Festive,6299,3820.62,33,False
+White Slim Suit,Clothing,Suit,White,32,Casual,Slim,Fleece,Women,Winter,5449,3446.1,1,False
+Navy Slim Jacket,Clothing,Jacket,Navy,XXL,Sporty,Slim,Polyester,Men,Summer,2949,1768.68,57,False
+Blue Relaxed Shirt,Clothing,Shirt,Blue,XS,Sporty,Relaxed,Cotton,Women,Winter,1099,584.83,43,False
+Red Relaxed Suit,Clothing,Suit,Red,S,Formal,Relaxed,Rayon,Women,Summer,3449,2035.43,84,False
+Red Oversized Suit,Clothing,Suit,Red,M,Ethnic,Oversized,Polyester,Men,Winter,6749,3123.59,8,True
+Navy Regular Shirt,Clothing,Shirt,Navy,XL,Formal,Regular,Cotton,Men,Summer,799,378.66,59,False
+Grey Regular Jeans,Clothing,Jeans,Grey,L,Streetwear,Regular,Linen,Unisex,All Season,1999,1160.91,142,True
+Red Regular Suit,Clothing,Suit,Red,L,Casual,Regular,Cotton,Women,Summer,4199,2330.18,33,False
+White Oversized Jeans,Clothing,Jeans,White,S,Formal,Oversized,Cotton,Unisex,Winter,1449,993.87,44,True
+Red Slim T-Shirt,Clothing,T-Shirt,Red,32,Sporty,Slim,Rayon,Men,Summer,499,289.42,130,False
+Maroon Relaxed Jeans,Clothing,Jeans,Maroon,32,Casual,Relaxed,Fleece,Unisex,Summer,1049,709.21,1,True
+Beige Oversized Shorts,Clothing,Shorts,Beige,34,Formal,Oversized,Rayon,Men,Festive,949,474.34,8,False
+Green Relaxed T-Shirt,Clothing,T-Shirt,Green,M,Streetwear,Relaxed,Fleece,Unisex,All Season,699,412.62,39,True
+Beige Slim Shirt,Clothing,Shirt,Beige,XXL,Formal,Slim,Polyester,Women,Winter,1549,815.77,67,False
+Maroon Relaxed Shorts,Clothing,Shorts,Maroon,XXL,Minimal,Relaxed,Denim,Men,Summer,399,227.95,21,False
+Brown Oversized Shorts,Clothing,Shorts,Brown,34,Sporty,Oversized,Cotton,Women,Summer,799,385.63,122,True
+Navy Straight Shirt,Clothing,Shirt,Navy,XS,Casual,Straight,Rayon,Men,Summer,699,425.88,88,False
+Grey Relaxed Jeans,Clothing,Jeans,Grey,L,Formal,Relaxed,Fleece,Men,Festive,2399,1320.67,64,True
+Green Relaxed Jacket,Clothing,Jacket,Green,30,Streetwear,Relaxed,Rayon,Unisex,Summer,3799,1908.72,140,False
+Blue Oversized T-Shirt,Clothing,T-Shirt,Blue,XL,Minimal,Oversized,Denim,Women,All Season,799,453.76,28,True
+Grey Slim Shirt,Clothing,Shirt,Grey,32,Sporty,Slim,Rayon,Unisex,All Season,949,638.21,62,False
+Red Oversized Hoodie,Clothing,Hoodie,Red,36,Minimal,Oversized,Fleece,Men,Winter,999,681.24,69,True
+Brown Straight Suit,Clothing,Suit,Brown,34,Streetwear,Straight,Linen,Women,All Season,7149,3237.61,10,False
+Navy Straight Jacket,Clothing,Jacket,Navy,36,Streetwear,Straight,Cotton,Women,Summer,2649,1667.56,36,False
+Red Regular T-Shirt,Clothing,T-Shirt,Red,32,Formal,Regular,Fleece,Unisex,Summer,699,332.82,132,True
+Maroon Relaxed Suit,Clothing,Suit,Maroon,34,Sporty,Relaxed,Denim,Men,Winter,8549,5956.74,122,True
+Red Oversized Jeans,Clothing,Jeans,Red,XS,Formal,Oversized,Linen,Women,Festive,1799,966.82,46,False
+Blue Relaxed Jeans,Clothing,Jeans,Blue,30,Sporty,Relaxed,Denim,Men,Winter,1799,1244.33,14,True
+Black Oversized Suit,Clothing,Suit,Black,S,Streetwear,Oversized,Fleece,Women,All Season,9899,5598.54,70,False
+Maroon Regular Jacket,Clothing,Jacket,Maroon,XS,Streetwear,Regular,Denim,Unisex,Festive,3749,2492.16,79,False
+Beige Oversized Jacket,Clothing,Jacket,Beige,L,Casual,Oversized,Cotton,Unisex,Winter,1549,1046.59,32,False
+Red Relaxed T-Shirt,Clothing,T-Shirt,Red,34,Ethnic,Relaxed,Linen,Women,All Season,499,261.47,121,False
+Beige Straight Hoodie,Clothing,Hoodie,Beige,XS,Sporty,Straight,Denim,Men,Festive,1749,801.67,124,True
+Black Regular Suit,Clothing,Suit,Black,XXL,Streetwear,Regular,Denim,Men,Winter,6399,4159.51,42,False
+Navy Relaxed Jacket,Clothing,Jacket,Navy,L,Minimal,Relaxed,Polyester,Men,All Season,1749,829.75,138,False
+Maroon Relaxed Shorts,Clothing,Shorts,Maroon,36,Ethnic,Relaxed,Denim,Unisex,Summer,699,448.77,131,True
+Blue Straight Suit,Clothing,Suit,Blue,S,Ethnic,Straight,Cotton,Men,All Season,6499,3247.16,41,False
+Navy Regular Suit,Clothing,Suit,Navy,30,Minimal,Regular,Linen,Men,Winter,3199,2091.11,78,False
+Red Regular T-Shirt,Clothing,T-Shirt,Red,M,Minimal,Regular,Cotton,Unisex,Festive,749,401.72,58,True
+Grey Straight T-Shirt,Clothing,T-Shirt,Grey,32,Casual,Straight,Rayon,Unisex,Summer,749,490.84,86,False
+Brown Straight Suit,Clothing,Suit,Brown,36,Sporty,Straight,Denim,Unisex,Summer,8899,5263.57,105,False
+Brown Oversized Shorts,Clothing,Shorts,Brown,36,Sporty,Oversized,Rayon,Unisex,Winter,699,458.74,74,False
+Grey Oversized Hoodie,Clothing,Hoodie,Grey,S,Formal,Oversized,Denim,Unisex,Festive,1899,1054.91,37,False
+Red Slim Suit,Clothing,Suit,Red,XXL,Ethnic,Slim,Linen,Women,Summer,9449,6456.92,74,False
+Navy Regular Hoodie,Clothing,Hoodie,Navy,34,Streetwear,Regular,Denim,Men,Festive,2349,1114.84,25,True
+Blue Slim Shirt,Clothing,Shirt,Blue,32,Casual,Slim,Cotton,Men,Summer,1749,949.82,54,False
+Green Oversized Jeans,Clothing,Jeans,Green,32,Formal,Oversized,Rayon,Unisex,Festive,1249,688.56,14,False
+Beige Relaxed Shirt,Clothing,Shirt,Beige,34,Minimal,Relaxed,Fleece,Unisex,Summer,1549,1063.07,61,False
+Black Straight T-Shirt,Clothing,T-Shirt,Black,M,Streetwear,Straight,Polyester,Women,All Season,649,297.07,131,False
+White Straight Jacket,Clothing,Jacket,White,S,Formal,Straight,Rayon,Women,Winter,2999,2079.67,30,False
+Green Relaxed Jacket,Clothing,Jacket,Green,S,Formal,Relaxed,Cotton,Women,Summer,2399,1589.44,116,False
+Grey Relaxed Jeans,Clothing,Jeans,Grey,XXL,Formal,Relaxed,Fleece,Men,All Season,2149,1102.34,139,True
+Green Oversized Shorts,Clothing,Shorts,Green,XS,Minimal,Oversized,Denim,Women,Summer,899,470.47,54,False
+Grey Oversized T-Shirt,Clothing,T-Shirt,Grey,L,Ethnic,Oversized,Denim,Men,Festive,699,346.39,92,False
+Beige Slim Suit,Clothing,Suit,Beige,32,Formal,Slim,Fleece,Men,Summer,8849,4179.46,101,False
+Navy Straight Jeans,Clothing,Jeans,Navy,36,Casual,Straight,Fleece,Men,All Season,1449,887.62,70,False
+Brown Oversized Shirt,Clothing,Shirt,Brown,XS,Formal,Oversized,Denim,Unisex,Festive,899,611.21,145,True
+Red Regular Shirt,Clothing,Shirt,Red,XS,Ethnic,Regular,Polyester,Men,Festive,1449,886.46,107,True
+Navy Oversized Suit,Clothing,Suit,Navy,36,Formal,Oversized,Cotton,Unisex,Summer,5349,3223.15,70,False
+White Oversized Suit,Clothing,Suit,White,XXL,Streetwear,Oversized,Linen,Unisex,All Season,9849,5522.43,71,False
+Red Slim Hoodie,Clothing,Hoodie,Red,XXL,Minimal,Slim,Cotton,Women,Winter,2199,1288.62,50,False
+Green Oversized Jacket,Clothing,Jacket,Green,XL,Formal,Oversized,Polyester,Men,Festive,3249,2058.95,78,True
+Black Slim Shorts,Clothing,Shorts,Black,L,Formal,Slim,Fleece,Men,Winter,649,423.08,125,True
+Green Oversized Shirt,Clothing,Shirt,Green,L,Sporty,Oversized,Fleece,Women,Festive,799,516.13,143,False
+Maroon Straight Suit,Clothing,Suit,Maroon,34,Streetwear,Straight,Fleece,Women,Festive,8899,4326.33,52,False
+Navy Relaxed Suit,Clothing,Suit,Navy,34,Minimal,Relaxed,Rayon,Unisex,All Season,8699,4605.45,71,True
+Blue Relaxed Shirt,Clothing,Shirt,Blue,XL,Minimal,Relaxed,Rayon,Men,Summer,949,593.9,93,False
+Navy Straight Jeans,Clothing,Jeans,Navy,34,Sporty,Straight,Denim,Unisex,Festive,2299,1528.69,150,True
+Black Straight T-Shirt,Clothing,T-Shirt,Black,XS,Streetwear,Straight,Linen,Men,Winter,499,293.66,15,False
+Blue Oversized Hoodie,Clothing,Hoodie,Blue,XS,Streetwear,Oversized,Cotton,Men,Summer,1199,823.47,34,False
+Blue Relaxed Suit,Clothing,Suit,Blue,XL,Formal,Relaxed,Rayon,Women,All Season,9599,5366.28,28,False
+Grey Oversized T-Shirt,Clothing,T-Shirt,Grey,XL,Minimal,Oversized,Cotton,Women,Summer,649,447.68,71,False
+Maroon Straight T-Shirt,Clothing,T-Shirt,Maroon,32,Ethnic,Straight,Linen,Women,Summer,649,395.12,64,False
+White Regular T-Shirt,Clothing,T-Shirt,White,36,Casual,Regular,Polyester,Unisex,Summer,649,390.39,129,False
+Brown Straight Suit,Clothing,Suit,Brown,M,Casual,Straight,Cotton,Unisex,All Season,6299,4342.52,77,False
+Beige Relaxed Shirt,Clothing,Shirt,Beige,34,Ethnic,Relaxed,Cotton,Unisex,Winter,699,402.97,13,False
+Red Regular Jacket,Clothing,Jacket,Red,S,Minimal,Regular,Cotton,Men,Summer,3149,2007.48,29,False
+Blue Oversized Shirt,Clothing,Shirt,Blue,XS,Casual,Oversized,Denim,Women,Summer,1699,1163.25,147,False
+Grey Slim Shorts,Clothing,Shorts,Grey,XL,Formal,Slim,Linen,Women,All Season,749,468.75,33,True
+Black Slim Shorts,Clothing,Shorts,Black,30,Minimal,Slim,Polyester,Unisex,All Season,799,513.21,53,False
+Beige Relaxed Suit,Clothing,Suit,Beige,XL,Streetwear,Relaxed,Cotton,Women,All Season,3599,2128.94,42,False
+Green Oversized Suit,Clothing,Suit,Green,36,Ethnic,Oversized,Denim,Unisex,Winter,6449,3902.04,98,False
+Navy Relaxed Hoodie,Clothing,Hoodie,Navy,30,Casual,Relaxed,Rayon,Unisex,Winter,1599,939.08,75,True
+Navy Oversized Hoodie,Clothing,Hoodie,Navy,M,Ethnic,Oversized,Linen,Unisex,Winter,1099,655.9,66,False
+Black Slim Jeans,Clothing,Jeans,Black,34,Minimal,Slim,Linen,Men,Summer,1499,949.44,33,False
+Red Oversized Jeans,Clothing,Jeans,Red,L,Formal,Oversized,Denim,Women,Festive,1149,659.47,52,False
+Maroon Slim T-Shirt,Clothing,T-Shirt,Maroon,XL,Casual,Slim,Linen,Unisex,Winter,699,407.93,131,False
+Navy Slim Shirt,Clothing,Shirt,Navy,S,Streetwear,Slim,Denim,Women,Summer,1049,600.01,33,True
+Green Relaxed Jeans,Clothing,Jeans,Green,36,Streetwear,Relaxed,Rayon,Women,Summer,1699,912.81,117,False
+Red Oversized Shirt,Clothing,Shirt,Red,L,Formal,Oversized,Rayon,Men,Festive,699,469.64,16,False
+Blue Oversized Hoodie,Clothing,Hoodie,Blue,30,Streetwear,Oversized,Denim,Women,Winter,2249,1269.51,117,False
+Red Straight Jacket,Clothing,Jacket,Red,L,Sporty,Straight,Rayon,Men,Festive,3849,2475.43,48,False
+Black Oversized T-Shirt,Clothing,T-Shirt,Black,S,Casual,Oversized,Fleece,Unisex,Winter,499,284.1,139,False
+Brown Oversized Shorts,Clothing,Shorts,Brown,L,Minimal,Oversized,Rayon,Men,Summer,799,477.24,90,False
+Maroon Oversized Shorts,Clothing,Shorts,Maroon,32,Streetwear,Oversized,Polyester,Unisex,All Season,449,225.52,97,False
+Beige Regular Shirt,Clothing,Shirt,Beige,L,Formal,Regular,Fleece,Women,Festive,999,515.17,68,False
+Black Relaxed Suit,Clothing,Suit,Black,S,Streetwear,Relaxed,Rayon,Men,Winter,4549,2159.51,42,False
+White Straight Hoodie,Clothing,Hoodie,White,34,Formal,Straight,Fleece,Unisex,Summer,2149,1324.12,12,False
+Brown Slim Jeans,Clothing,Jeans,Brown,34,Formal,Slim,Fleece,Women,Festive,1249,820.16,44,True
+White Oversized Jeans,Clothing,Jeans,White,32,Minimal,Oversized,Linen,Unisex,Festive,1399,847.15,30,True
+White Straight Hoodie,Clothing,Hoodie,White,30,Ethnic,Straight,Fleece,Men,All Season,999,639.19,12,False
+Beige Slim Jacket,Clothing,Jacket,Beige,XS,Formal,Slim,Fleece,Unisex,Summer,2599,1436.21,101,False
+Navy Straight Suit,Clothing,Suit,Navy,30,Sporty,Straight,Rayon,Men,All Season,8999,5520.64,13,False
+Grey Regular Jeans,Clothing,Jeans,Grey,M,Minimal,Regular,Denim,Unisex,Winter,1399,839.43,9,False
+White Slim Jeans,Clothing,Jeans,White,36,Minimal,Slim,Polyester,Women,Winter,1349,679.39,114,False
+Brown Relaxed Hoodie,Clothing,Hoodie,Brown,36,Ethnic,Relaxed,Polyester,Unisex,Summer,1449,916.75,136,False
+Navy Regular Jacket,Clothing,Jacket,Navy,XXL,Sporty,Regular,Denim,Men,Summer,3699,2060.09,45,False
+Navy Oversized Jeans,Clothing,Jeans,Navy,XL,Ethnic,Oversized,Rayon,Women,All Season,2099,1025.26,81,False
+Beige Slim Jacket,Clothing,Jacket,Beige,30,Ethnic,Slim,Linen,Women,Winter,3049,1388.7,36,False
+Black Oversized Shirt,Clothing,Shirt,Black,XS,Streetwear,Oversized,Linen,Unisex,Summer,1399,834.81,29,True
+Brown Oversized Shirt,Clothing,Shirt,Brown,30,Sporty,Oversized,Denim,Women,Winter,1699,1037.9,77,False
+White Relaxed Shirt,Clothing,Shirt,White,32,Sporty,Relaxed,Polyester,Women,All Season,1299,869.82,56,False
+Maroon Straight Shirt,Clothing,Shirt,Maroon,XL,Ethnic,Straight,Cotton,Unisex,Summer,1399,959.7,1,False
+Maroon Relaxed Hoodie,Clothing,Hoodie,Maroon,S,Formal,Relaxed,Cotton,Women,Festive,1449,908.35,122,False
+Navy Regular Suit,Clothing,Suit,Navy,36,Ethnic,Regular,Polyester,Unisex,Summer,9649,5189.58,92,False
+Black Relaxed Jacket,Clothing,Jacket,Black,36,Ethnic,Relaxed,Polyester,Women,Winter,1599,794.44,92,False
+Grey Relaxed T-Shirt,Clothing,T-Shirt,Grey,34,Streetwear,Relaxed,Rayon,Women,Festive,449,310.27,19,False
+Grey Regular Shorts,Clothing,Shorts,Grey,S,Casual,Regular,Cotton,Unisex,Winter,549,300.22,133,False
+Blue Straight Jeans,Clothing,Jeans,Blue,M,Streetwear,Straight,Linen,Unisex,Festive,2149,1082.76,24,False
+Grey Straight Jacket,Clothing,Jacket,Grey,XL,Sporty,Straight,Cotton,Women,All Season,2499,1335.16,110,False
+Red Regular Hoodie,Clothing,Hoodie,Red,36,Sporty,Regular,Linen,Men,Winter,2299,1566.6,150,False
+White Slim Shirt,Clothing,Shirt,White,XS,Streetwear,Slim,Linen,Men,Festive,999,623.29,4,False
+White Slim T-Shirt,Clothing,T-Shirt,White,34,Ethnic,Slim,Fleece,Women,Winter,499,249.1,107,False
+Beige Oversized Hoodie,Clothing,Hoodie,Beige,36,Formal,Oversized,Denim,Men,All Season,1149,704.69,117,True
+Black Straight Jacket,Clothing,Jacket,Black,XXL,Minimal,Straight,Rayon,Women,Summer,3149,1809.48,89,False
+Grey Straight Suit,Clothing,Suit,Grey,S,Sporty,Straight,Linen,Unisex,Festive,9299,6175.36,116,False
+Navy Oversized Jeans,Clothing,Jeans,Navy,L,Streetwear,Oversized,Polyester,Women,All Season,1149,768.73,122,False
+Green Relaxed T-Shirt,Clothing,T-Shirt,Green,36,Sporty,Relaxed,Fleece,Unisex,Summer,649,402.85,19,False
+Maroon Oversized Jeans,Clothing,Jeans,Maroon,36,Sporty,Oversized,Denim,Unisex,All Season,1799,874.74,22,True
+Grey Slim Jacket,Clothing,Jacket,Grey,M,Sporty,Slim,Linen,Women,Winter,3499,1780.87,9,False
+Brown Regular Hoodie,Clothing,Hoodie,Brown,S,Formal,Regular,Denim,Women,Winter,1899,988.65,54,False
+Black Straight Hoodie,Clothing,Hoodie,Black,36,Casual,Straight,Linen,Men,All Season,2249,1502.89,106,False
+Red Relaxed Suit,Clothing,Suit,Red,30,Ethnic,Relaxed,Denim,Unisex,Winter,4099,2519.04,124,False
+Grey Oversized Jeans,Clothing,Jeans,Grey,L,Ethnic,Oversized,Cotton,Unisex,All Season,1549,1028.65,113,True
+Grey Slim Jacket,Clothing,Jacket,Grey,XXL,Streetwear,Slim,Fleece,Men,Winter,2599,1496.0,93,False
+Green Regular Shirt,Clothing,Shirt,Green,S,Ethnic,Regular,Fleece,Men,Winter,1599,1073.19,149,True
+Green Straight Jeans,Clothing,Jeans,Green,XXL,Formal,Straight,Rayon,Unisex,Summer,2449,1472.44,74,True
+Brown Relaxed T-Shirt,Clothing,T-Shirt,Brown,M,Minimal,Relaxed,Cotton,Men,All Season,749,393.19,116,False
+Blue Straight Hoodie,Clothing,Hoodie,Blue,34,Sporty,Straight,Denim,Women,Festive,1349,620.55,146,False
+Black Straight Shorts,Clothing,Shorts,Black,S,Formal,Straight,Denim,Unisex,Summer,499,324.09,107,False
+Navy Oversized T-Shirt,Clothing,T-Shirt,Navy,34,Formal,Oversized,Linen,Unisex,Festive,599,280.92,53,False
+Beige Oversized Jacket,Clothing,Jacket,Beige,30,Casual,Oversized,Denim,Women,Festive,2149,1174.06,99,True
+Navy Straight Shorts,Clothing,Shorts,Navy,S,Formal,Straight,Rayon,Unisex,Festive,849,570.81,148,False
+Brown Regular Shirt,Clothing,Shirt,Brown,XXL,Minimal,Regular,Linen,Men,Summer,999,469.76,111,True
+Black Oversized Jacket,Clothing,Jacket,Black,XXL,Ethnic,Oversized,Denim,Women,All Season,3399,1725.49,21,False
+Grey Relaxed Jacket,Clothing,Jacket,Grey,L,Ethnic,Relaxed,Cotton,Men,Festive,3599,2277.28,10,False
+Beige Oversized Shorts,Clothing,Shorts,Beige,XS,Casual,Oversized,Cotton,Men,Festive,599,408.42,101,True
+Grey Slim Jacket,Clothing,Jacket,Grey,32,Formal,Slim,Polyester,Men,All Season,1649,1016.78,94,True
+Grey Relaxed Hoodie,Clothing,Hoodie,Grey,36,Formal,Relaxed,Polyester,Unisex,All Season,1899,957.23,99,False
+Navy Relaxed Shirt,Clothing,Shirt,Navy,32,Formal,Relaxed,Cotton,Unisex,Winter,1349,732.02,34,False
+Grey Slim Jacket,Clothing,Jacket,Grey,S,Formal,Slim,Denim,Men,Winter,1549,840.96,45,True
+Green Slim Jeans,Clothing,Jeans,Green,L,Ethnic,Slim,Fleece,Unisex,All Season,1349,900.01,95,False
+Grey Regular Jacket,Clothing,Jacket,Grey,XL,Minimal,Regular,Denim,Men,Festive,3349,2038.01,3,False
+Grey Slim Suit,Clothing,Suit,Grey,34,Minimal,Slim,Fleece,Women,Summer,3149,1870.04,107,True
+Grey Slim Shirt,Clothing,Shirt,Grey,30,Minimal,Slim,Denim,Unisex,Festive,1349,913.04,50,False
+Navy Oversized Jacket,Clothing,Jacket,Navy,XL,Ethnic,Oversized,Fleece,Women,Summer,3649,2161.05,52,False
+Blue Slim Shorts,Clothing,Shorts,Blue,36,Sporty,Slim,Fleece,Women,Summer,899,461.93,6,False
+Brown Oversized T-Shirt,Clothing,T-Shirt,Brown,30,Minimal,Oversized,Polyester,Women,Festive,649,402.59,81,True
+Red Regular Shorts,Clothing,Shorts,Red,32,Streetwear,Regular,Cotton,Women,All Season,699,459.89,148,True
+Green Regular Hoodie,Clothing,Hoodie,Green,L,Minimal,Regular,Denim,Unisex,Summer,2199,1404.62,87,False
+Brown Straight Shirt,Clothing,Shirt,Brown,XS,Ethnic,Straight,Polyester,Men,Festive,1349,618.31,76,False
+Navy Oversized Jeans,Clothing,Jeans,Navy,XS,Minimal,Oversized,Linen,Men,Summer,1799,1097.78,137,False
+Brown Slim Hoodie,Clothing,Hoodie,Brown,M,Streetwear,Slim,Cotton,Women,Summer,2249,1551.42,35,False
+Brown Straight Jeans,Clothing,Jeans,Brown,L,Minimal,Straight,Cotton,Men,Festive,1049,545.73,122,False
+Maroon Straight Suit,Clothing,Suit,Maroon,L,Ethnic,Straight,Polyester,Men,All Season,7699,3654.88,122,False
+Brown Straight T-Shirt,Clothing,T-Shirt,Brown,XXL,Sporty,Straight,Polyester,Men,Summer,649,372.4,50,False
+Black Relaxed Hoodie,Clothing,Hoodie,Black,M,Formal,Relaxed,Polyester,Women,Summer,1699,898.6,106,False
+White Relaxed T-Shirt,Clothing,T-Shirt,White,XL,Ethnic,Relaxed,Polyester,Men,Festive,749,491.7,111,False
+Red Oversized Jacket,Clothing,Jacket,Red,XS,Casual,Oversized,Linen,Men,Summer,3349,2009.9,14,False
+Grey Relaxed Shirt,Clothing,Shirt,Grey,30,Ethnic,Relaxed,Linen,Men,All Season,1099,756.11,149,True
+White Regular Shirt,Clothing,Shirt,White,XL,Formal,Regular,Cotton,Women,Winter,999,682.79,15,False
+Green Slim Jacket,Clothing,Jacket,Green,XL,Formal,Slim,Cotton,Men,All Season,3349,2161.63,1,False
+Maroon Regular Shirt,Clothing,Shirt,Maroon,34,Formal,Regular,Linen,Men,Winter,1649,821.43,15,False
+Navy Oversized T-Shirt,Clothing,T-Shirt,Navy,L,Casual,Oversized,Cotton,Unisex,Winter,749,419.89,80,False
+Maroon Straight Jacket,Clothing,Jacket,Maroon,L,Sporty,Straight,Rayon,Women,All Season,1699,813.58,43,False
+Grey Straight Jeans,Clothing,Jeans,Grey,XS,Streetwear,Straight,Rayon,Unisex,Summer,2449,1289.97,112,False
+Beige Oversized Shirt,Clothing,Shirt,Beige,34,Ethnic,Oversized,Polyester,Unisex,Festive,1399,780.84,10,False
+Blue Oversized T-Shirt,Clothing,T-Shirt,Blue,L,Casual,Oversized,Fleece,Women,Festive,849,535.76,56,True
+Red Straight Shorts,Clothing,Shorts,Red,XL,Streetwear,Straight,Fleece,Unisex,Summer,549,279.13,78,False
+Green Relaxed T-Shirt,Clothing,T-Shirt,Green,XS,Streetwear,Relaxed,Rayon,Unisex,Festive,399,229.21,94,False
+White Slim Shorts,Clothing,Shorts,White,30,Casual,Slim,Linen,Women,Festive,599,317.75,145,True
+Green Relaxed Shorts,Clothing,Shorts,Green,M,Sporty,Relaxed,Linen,Unisex,All Season,799,411.9,115,False
+Beige Slim Shorts,Clothing,Shorts,Beige,36,Formal,Slim,Linen,Unisex,Winter,449,263.99,38,True
+Navy Slim Jeans,Clothing,Jeans,Navy,34,Minimal,Slim,Denim,Women,Festive,2049,1229.46,110,False
+Grey Relaxed Hoodie,Clothing,Hoodie,Grey,XS,Casual,Relaxed,Fleece,Men,Winter,1349,924.12,84,True
+Grey Slim Shirt,Clothing,Shirt,Grey,L,Sporty,Slim,Fleece,Unisex,Festive,1649,855.6,141,False
+Black Straight Jacket,Clothing,Jacket,Black,XS,Sporty,Straight,Linen,Women,Winter,3399,2009.31,61,True
+Brown Regular Hoodie,Clothing,Hoodie,Brown,XXL,Sporty,Regular,Rayon,Men,Winter,1949,1033.84,18,False
+Green Regular T-Shirt,Clothing,T-Shirt,Green,M,Casual,Regular,Rayon,Men,All Season,949,555.06,144,False
+Blue Oversized Shirt,Clothing,Shirt,Blue,30,Ethnic,Oversized,Rayon,Unisex,All Season,849,428.81,144,False
+Maroon Regular Shorts,Clothing,Shorts,Maroon,XXL,Ethnic,Regular,Fleece,Men,Festive,649,362.77,17,False
+Grey Oversized Jeans,Clothing,Jeans,Grey,S,Ethnic,Oversized,Fleece,Unisex,Festive,1549,759.64,5,False
+Beige Straight T-Shirt,Clothing,T-Shirt,Beige,XS,Streetwear,Straight,Denim,Unisex,Festive,799,453.48,26,True
+Red Slim Jacket,Clothing,Jacket,Red,S,Sporty,Slim,Polyester,Women,Summer,2299,1463.49,90,False
+Navy Straight Shorts,Clothing,Shorts,Navy,XS,Casual,Straight,Polyester,Men,All Season,499,316.51,26,False
+Blue Regular Jeans,Clothing,Jeans,Blue,S,Formal,Regular,Fleece,Women,Festive,1299,862.56,77,True
+White Straight Shorts,Clothing,Shorts,White,M,Ethnic,Straight,Rayon,Men,All Season,699,435.74,71,False
+Beige Regular Shirt,Clothing,Shirt,Beige,30,Sporty,Regular,Linen,Men,Summer,1199,666.76,127,True
+Brown Straight Hoodie,Clothing,Hoodie,Brown,34,Streetwear,Straight,Fleece,Unisex,Winter,2349,1518.42,20,False
+White Straight Suit,Clothing,Suit,White,36,Streetwear,Straight,Fleece,Women,Summer,9449,6026.72,27,True

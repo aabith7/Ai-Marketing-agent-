@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Fashion Marketing Agent</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <main class="app-shell">
+        <section class="workspace">
+            <aside class="upload-panel">
+                <div>
+                    <p class="eyebrow">New Product Agent</p>
+                    <h1>Fashion launch intelligence</h1>
+                </div>
+
+                <label class="file-drop" for="imageInput">
+                    <input id="imageInput" type="file" accept="image/*">
+                    <span>Upload cloth image</span>
+                    <small>JPG, PNG, WEBP</small>
+                </label>
+
+                <img id="previewImage" class="preview hidden" alt="Uploaded product preview">
+
+                <label class="field">
+                    <span>Fabric</span>
+                    <select id="fabricInput">
+                        <option>Cotton</option>
+                        <option>Denim</option>
+                        <option>Fleece</option>
+                        <option>Linen</option>
+                        <option>Polyester</option>
+                        <option>Rayon</option>
+                        <option>Wool</option>
+                    </select>
+                </label>
+
+                <button id="analyzeButton" type="button">Analyze Product</button>
+                <p id="statusText" class="status"></p>
+            </aside>
+
+            <section class="results-panel">
+                <div class="result-header">
+                    <div>
+                        <p class="eyebrow">Recommendation</p>
+                        <h2 id="productType">Upload a product to begin</h2>
+                    </div>
+                    <span id="evidenceBadge" class="badge">Waiting</span>
+                </div>
+
+                <div id="summaryCards" class="metric-grid"></div>
+
+                <section class="section-block">
+                    <h3>Marketing Advice</h3>
+                    <div id="adviceGrid" class="advice-grid"></div>
+                </section>
+
+                <section id="chartsSection" class="section-block hidden">
+                    <h3>Similar Product Behavior</h3>
+                    <div class="chart-grid">
+                        <div class="chart-box"><canvas id="monthlySalesChart"></canvas></div>
+                        <div class="chart-box"><canvas id="monthlyRevenueChart"></canvas></div>
+                        <div class="chart-box"><canvas id="topSalesChart"></canvas></div>
+                        <div class="chart-box"><canvas id="topViewsChart"></canvas></div>
+                        <div class="chart-box wide"><canvas id="pricePerformanceChart"></canvas></div>
+                    </div>
+                </section>
+
+                <section id="researchSection" class="section-block hidden">
+                    <h3>Web Market Research</h3>
+                    <p id="researchAnswer" class="research-answer"></p>
+                    <div id="researchResults" class="research-list"></div>
+                </section>
+
+                <section class="section-block">
+                    <h3>Extracted Attributes</h3>
+                    <div id="attributesGrid" class="pill-grid"></div>
+                </section>
+
+                <section id="similarSection" class="section-block hidden">
+                    <h3>Similar Products</h3>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Score</th>
+                                    <th>Price</th>
+                                    <th>Stock</th>
+                                </tr>
+                            </thead>
+                            <tbody id="similarProductsTable"></tbody>
+                        </table>
+                    </div>
+                </section>
+            </section>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

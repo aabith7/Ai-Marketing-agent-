@@ -1,0 +1,158 @@
+INFO:     127.0.0.1:52731 - "GET / HTTP/1.1" 200 OK
+
+[1/5] Analyzing image: C:\Users\aabit\OneDrive\Documents\ai-marketing-agent\backend\uploads\964cd123-66b1-47b2-9ea3-32ebcb1a114b.webp
+
+Raw vision output:
+{
+  "category": "Clothing",
+  "sub_category": "Jeans",
+  "color": "Grey",
+  "fit": "Slim",
+  "style": "Casual",
+  "gender": "Men",
+  "season": "All Season",
+  "keywords": ["dark grey", "slim fit", "jeans"]
+}
+
+[2/5] Retrieving similar products from database
+Strong similar products found: 8
+
+[3/5] Similar products found, analyzing internal past sales behavior
+
+[4/5] Generating LLM marketing advice
+
+[5/5] Agent finished
+INFO:     127.0.0.1:62528 - "POST /new-product-agent HTTP/1.1" 200 OK
+
+[1/5] Analyzing image: C:\Users\aabit\OneDrive\Documents\ai-marketing-agent\backend\uploads\e7617a30-3944-4505-8e7a-32754c1c131c.webp
+
+Raw vision output:
+{
+  "category": "Clothing",
+  "sub_category": "Dress",
+  "color": "purple",
+  "fit": "Regular",
+  "style": "Formal",
+  "gender": "Women",
+  "season": "All Season",
+  "keywords": ["sequins", "ruffles", "lavender"]
+}
+
+[2/5] Retrieving similar products from database
+Strong similar products found: 0
+
+[3/5] No strong similar products found, doing web market research
+
+[4/5] Generating LLM marketing advice
+
+[5/5] Agent finished
+INFO:     127.0.0.1:56045 - "POST /new-product-agent HTTP/1.1" 200 OK
+
+[1/5] Analyzing image: C:\Users\aabit\OneDrive\Documents\ai-marketing-agent\backend\uploads\e1f8e1c6-4375-40ce-b61e-497c65dd7c32.webp
+
+Raw vision output:
+{
+  "category": "Clothing",
+  "sub_category": "Jeans",
+  "color": null,
+  "fit": "Slim",
+  "style": "Casual",
+  "gender": "Men",
+  "season": "All Season",
+  "keywords": ["denim", "faded"]
+}
+
+[2/5] Retrieving similar products from database
+Strong similar products found: 8
+
+[3/5] Similar products found, analyzing internal past sales behavior
+
+[4/5] Generating LLM marketing advice
+
+[5/5] Agent finished
+INFO:     127.0.0.1:55361 - "POST /new-product-agent HTTP/1.1" 200 OK
+
+[1/5] Analyzing image: C:\Users\aabit\OneDrive\Documents\ai-marketing-agent\backend\uploads\3f4c53be-9126-46b5-964e-f1f653c90f29.webp
+
+Raw vision output:
+{
+  "category": "Clothing",
+  "sub_category": "Top",
+  "color": null,
+  "fit": null,
+  "style": "Ethnic",
+  "gender": "Women",
+  "season": null,
+  "keywords": ["ajrak print", "peplum top", "3/4 sleeve"]
+}
+
+[2/5] Retrieving similar products from database
+Strong similar products found: 0
+
+[3/5] No strong similar products found, doing web market research
+
+[4/5] Generating LLM marketing advice
+
+[5/5] Agent finished
+INFO:     127.0.0.1:55352 - "POST /new-product-agent HTTP/1.1" 200 OK
+
+[1/5] Analyzing image: C:\Users\aabit\OneDrive\Documents\ai-marketing-agent\backend\uploads\8a627d62-0cdc-4002-93ef-766fda0a08a5.webp
+
+Raw vision output:
+{
+  "category": "Clothing",
+  "sub_category": "Top",
+  "color": null,
+  "fit": null,
+  "style": "Ethnic",
+  "gender": "Women",
+  "season": null,
+  "keywords": ["Ajrak print", "V-neck", "3/4 sleeve"]
+}
+
+[2/5] Retrieving similar products from database
+Strong similar products found: 0
+
+[3/5] No strong similar products found, doing web market research
+
+[4/5] Generating LLM marketing advice
+
+[5/5] Agent finished
+INFO:     127.0.0.1:62620 - "POST /new-product-agent HTTP/1.1" 200 OK
+
+[1/5] Analyzing image: C:\Users\aabit\OneDrive\Documents\ai-marketing-agent\backend\uploads\d1072bd2-baa7-450a-9a81-96c5db037741.webp
+
+Raw vision output:
+{
+  "category": "Clothing",
+  "sub_category": "Top",
+  "color": null,
+  "fit": null,
+  "style": "Ethnic",
+  "gender": "Women",
+  "season": "All Season",
+  "keywords": ["ajrak print", "peplum top", "3/4 sleeve"]
+}
+
+[2/5] Retrieving similar products from database
+Strong similar products found: 0
+
+[3/5] No strong similar products found, doing web market research
+
+[4/5] Generating LLM marketing advice
+
+[5/5] Agent finished
+INFO:     127.0.0.1:52486 - "POST /new-product-agent HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51531 - "POST /predict HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51531 - "POST /predict HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51531 - "POST /predict HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51531 - "POST /predict HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51531 - "POST /predict HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51531 - "POST /predict HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51531 - "POST /predict HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51531 - "POST /predict HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51531 - "POST /predict HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51531 - "POST /predict HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51531 - "POST /predict HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51531 - "POST /predict HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51531 - "POST /predict HTTP/1.1" 404 Not Found
